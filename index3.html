@@ -235,7 +235,8 @@
       { "title": "November 2026 SBI account statement", "url": "https://www.icloud.com/iclouddrive/0f6y5ldrts2HE17aEEtxhZyuQ", "password": "35953191291" },
       { "title": "November 2026 Kotak Mahindra Bank account statement", "url": "https://www.icloud.com/iclouddrive/0bfBv6IGW63kuUCZEo6WqoDNw", "password": "392756858" },
       { "title": "December 2026 House rent receipt (1 Dec 2026)", "url": "https://www.icloud.com/iclouddrive/0cbrfiJX8oxu20VjLWCOXjI4Q" },
-      { "title": "November 2026 Mutual Fund statement", "url": "https://www.icloud.com/iclouddrive/05fPLwEARHxzAQny50wo7H8UA", "password": "somi1912" }
+      { "title": "November 2026 Mutual Fund statement", "url": "https://www.icloud.com/iclouddrive/05fPLwEARHxzAQny50wo7H8UA", "password": "somi1912" },
+      { "title": "November 2026 Auto Loan debit statement", "url": "https://www.icloud.com/iclouddrive/043_SnW2DEmelU34PZPKLB_zg" }
     ]},
     { "id": "2026-11", "name": "November 2026", "meta": "Statements generated 26 Oct 2026", "links": [
       { "title": "October 2026 Payslip", "url": "https://www.icloud.com/iclouddrive/0efL8jPHsCHSvN-pTZnJypeZQ" },
@@ -399,12 +400,13 @@
       tax:{label:"Tax",c:"var(--c-tax)",svg:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M8.5 11.5l7 7M15.5 11.5l-7 7"/>'},
       rent:{label:"Housing",c:"var(--c-rent)",svg:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>'},
       util:{label:"Utilities",c:"var(--c-util)",svg:'<path d="M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0M2 9.5a15 15 0 0 1 20 0"/><circle cx="12" cy="20" r="1"/>'},
+      loan:{label:"Loans",c:"var(--c-tax)",svg:'<path d="M5 17h14M6 17l1.5-5h9L18 17"/><circle cx="8" cy="18" r="1.5"/><circle cx="16" cy="18" r="1.5"/><path d="M8 12l1-3h6l1 3"/>'},
       prov:{label:"Provident fund",c:"var(--c-prov)",svg:'<path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/>'},
       ins:{label:"Insurance",c:"var(--c-ins)",svg:'<path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/>'},
       archive:{label:"Archive",c:"var(--c-arch)",svg:'<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 11h18"/>'},
       doc:{label:"Document",c:"var(--c-doc)",svg:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>'}
     };
-    var ORDER={pay:0,tax:1,bank:2,fund:3,rent:4,util:5,prov:6,ins:7,archive:8,doc:9};
+    var ORDER={pay:0,tax:1,bank:2,loan:3,fund:4,rent:5,util:6,prov:7,ins:8,archive:9,doc:10};
 
     function classify(link){
       var t=(link.title||"").toLowerCase();
@@ -427,6 +429,7 @@
         else if(/internet|broadband|wifi|mobile bill|airtel|jio|vodafone|\bvi\b|electricity|gas bill/.test(t)) out.type="util";
         else if(/mutual|\bmf\b|cams|folio/.test(t)) out.type="fund";
         else if(/tax|computation|earnings|ctc|form 16|ytd/.test(t)) out.type="tax";
+        else if(/\bloan\b|\bemi\b/.test(t)) out.type="loan";
         else if(/rent/.test(t)) out.type="rent";
         else if(/payslip|salary/.test(t)) out.type="pay";
         else if(/sbi|kotak|hdfc|icici|bank|account statement|passbook|statement/.test(t)) out.type="bank";
@@ -582,7 +585,7 @@
           if(!searching && yr!=="all" && yr!=="ref" && (m.id||"").slice(0,4)!==yr) return;
           var links=(m.links||[]).filter(function(l){return matches(l,q);});
           if(searching && links.length===0) return;
-          links=links.slice().map(function(l,i){return {l:l,i:i,o:(ORDER[classify(l).type]||9)};})
+          links=links.slice().map(function(l,i){return {l:l,i:i,o:(ORDER.hasOwnProperty(classify(l).type)?ORDER[classify(l).type]:99)};})
             .sort(function(a,b){return a.o-b.o || a.i-b.i;}).map(function(x){return x.l;});
           total+=links.length; shown++;
           var openIt = searching || (yr!=="all" && yr!=="ref") || !firstOpen;
