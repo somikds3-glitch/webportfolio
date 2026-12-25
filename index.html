@@ -288,6 +288,8 @@
     .modal-title { margin: 0 0 6px 0; font-size: 20px; font-weight: 800; }
     .modal-sub { margin: 0 0 10px 0; color: #555; }
     .modal-year { font-weight: 700; color: #000; }
+    .claude-badge { display: inline-flex; align-items: center; gap: 5px; vertical-align: middle; margin-left: 6px; padding: 2px 9px 2px 6px; border: 1px solid #e8c9b8; border-radius: 999px; background: #fdf3ec; color: #9a4a21; font-size: 12px; font-weight: 700; line-height: 1.4; white-space: nowrap; }
+    .claude-badge svg { width: 14px; height: 14px; flex: none; }
 
     /* Modal tabs */
     .modal-tabs {
@@ -1667,7 +1669,7 @@
           data-payload='{
             "year":"2027",
             "title":"MSCI Inc.",
-            "subtitle":"Senior Associate, DCS (Data Operations)",
+            "subtitle":"Senior Associate, DCS (Data Operations) · AI Data Extraction Claude Skill Builder (E&S Programs Datapoints) (Nov’26 – Present)",
             "img":"MSCI.png",
             "alt":"MSCI logo",
             "tab":"MSCI"
@@ -3366,7 +3368,10 @@
   
       function renderEntry(entry) {
         mTitle.textContent = entry.title || '';
-        mSub.innerHTML = `<span class="modal-year">${entry.year || ''}</span> — ${entry.subtitle || ''}`;
+        const claudeBadge = (entry.subtitle || '').includes('Claude Skill Builder')
+          ? ' <span class="claude-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="#d97757" stroke-width="2.6" stroke-linecap="round"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></g></svg>Claude</span>'
+          : '';
+        mSub.innerHTML = `<span class="modal-year">${entry.year || ''}</span> — ${entry.subtitle || ''}${claudeBadge}`;
         mImg.src = entry.img || '';
         mImg.alt = entry.alt || entry.title || 'Logo';
       }
