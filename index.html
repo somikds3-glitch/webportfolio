@@ -290,6 +290,12 @@
     .modal-year { font-weight: 700; color: #000; }
     .claude-badge { display: inline-flex; align-items: center; gap: 5px; vertical-align: middle; margin-left: 6px; padding: 2px 9px 2px 6px; border: 1px solid #e8c9b8; border-radius: 999px; background: #fdf3ec; color: #9a4a21; font-size: 12px; font-weight: 700; line-height: 1.4; white-space: nowrap; }
     .claude-badge svg { width: 14px; height: 14px; flex: none; }
+    .modal-role-label { display: block; margin-top: 12px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #888; }
+    .modal-role-label:first-of-type { margin-top: 8px; }
+    .modal-role-name { display: block; margin-top: 3px; color: #333; font-weight: 600; }
+    .modal-role-additional { display: block; margin-top: 14px; padding-top: 12px; border-top: 1px solid #e5e5e5; }
+    .modal-role-additional .modal-role-label { margin-top: 0; }
+    .modal-tenure { color: #555; font-weight: 400; white-space: nowrap; }
 
     /* Modal tabs */
     .modal-tabs {
@@ -1669,7 +1675,9 @@
           data-payload='{
             "year":"2027",
             "title":"MSCI Inc.",
-            "subtitle":"Senior Associate, DCS (Data Operations) · AI Data Extraction Claude Skill Builder (E&S Programs Datapoints) (Nov’26 – Present)",
+            "subtitle":"Senior Associate, DCS (Data Operations)",
+            "additionalRole":"AI Data Extraction Claude Skill Builder (E&S Programs Datapoints)",
+            "additionalTenure":"Nov’26 – Present",
             "img":"MSCI.png",
             "alt":"MSCI logo",
             "tab":"MSCI"
@@ -3368,10 +3376,19 @@
   
       function renderEntry(entry) {
         mTitle.textContent = entry.title || '';
-        const claudeBadge = (entry.subtitle || '').includes('Claude Skill Builder')
+        const claudeBadge = (entry.additionalRole || '').includes('Claude Skill Builder')
           ? ' <span class="claude-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="#d97757" stroke-width="2.6" stroke-linecap="round"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></g></svg>Claude</span>'
           : '';
-        mSub.innerHTML = `<span class="modal-year">${entry.year || ''}</span> — ${entry.subtitle || ''}${claudeBadge}`;
+        if (entry.additionalRole) {
+          mSub.innerHTML =
+            `<span class="modal-year">${entry.year || ''}</span>` +
+            `<span class="modal-role-label">Existing designation</span>` +
+            `<span class="modal-role-name">${entry.subtitle || ''}</span>` +
+            `<span class="modal-role-additional"><span class="modal-role-label">Additional designation</span>` +
+            `<span class="modal-role-name">${entry.additionalRole} <span class="modal-tenure">(${entry.additionalTenure || ''})</span>${claudeBadge}</span></span>`;
+        } else {
+          mSub.innerHTML = `<span class="modal-year">${entry.year || ''}</span> — ${entry.subtitle || ''}`;
+        }
         mImg.src = entry.img || '';
         mImg.alt = entry.alt || entry.title || 'Logo';
       }
