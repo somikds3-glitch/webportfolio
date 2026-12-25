@@ -8,11 +8,7 @@
   <meta property="og:title" content="Portfolio – Somik Das">
   <meta property="og:description" content="Somik Das — Data Ops, BI & Analytics. View projects, certifications and resume.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://somikds3-glitch.github.io/webportfolio/index100.html">
-  <meta name="description" content="Somik Das — Data Operations, BI and Analytics professional. Career, projects, certifications and testimonials.">
-  <meta name="theme-color" content="#0047AB">
-  <link rel="preload" as="image" href="IMG_5903.png">
-  <link rel="canonical" href="https://somikds3-glitch.github.io/webportfolio/index100.html">
+  <meta property="og:url" content="https://somikds3-glitch.github.io/webportfolio/">
   <meta property="og:image" content="https://somikds3-glitch.github.io/webportfolio/MSCI.png">
   
   <meta name="twitter:card" content="summary_large_image">
@@ -20,6 +16,8 @@
   <meta name="twitter:description" content="Somik Das — Data Ops, BI & Analytics.">
   <meta name="twitter:image" content="https://somikds3-glitch.github.io/webportfolio/MSCI.png">
   
+  <meta name="description" content="Somik Das — Data Ops, BI, Analytics and agentic AI pipelines. Career, projects, certifications and testimonials.">
+  <meta name="theme-color" content="#070b1f">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <style>
@@ -94,7 +92,7 @@
       background-position: center center, center center;
       background-repeat: no-repeat, no-repeat;
       background-size: cover, cover;
-      background-attachment: scroll, scroll;
+      background-attachment: fixed, fixed;
       color: #fff;
       position: relative;
     }
@@ -148,6 +146,8 @@
       padding: 30px 40px;
       border-radius: 16px;
       background: rgba(255, 255, 255, 0.12); /* frosted glass look */
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       color: #fff;
       font-size: 18px;
       line-height: 1.8;
@@ -393,6 +393,8 @@
   color: #fff;
   border: 1px solid rgba(255,255,255,0.14);
   box-shadow: 0 20px 50px rgba(0,0,0,0.35), inset 0 0 0 1px rgba(255,255,255,0.06);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   text-align: left;
 }
 .frost-card .role-header{ margin-bottom: 8px; }
@@ -594,8 +596,8 @@
        CLOUD EFFECT KEYFRAMES
     ---------------------- */
     @keyframes cloudFade {
-      0%   { opacity: 0; transform: translateY(60px); }
-      100% { opacity: 1; transform: translateY(0); }
+      0%   { opacity: 0; filter: blur(20px); transform: translateY(60px); }
+      100% { opacity: 1; filter: blur(0);    transform: translateY(0); }
     }
     /* ----------------------
    GDRC Two-Column Section
@@ -1298,87 +1300,102 @@
 
   </style>
 
-  <style>
-  /* index100: Apple-style polish, original colour theme kept
-     (white / #222 / black / cobalt #0047AB family). No blur, no observers. */
-  :root{ --nav-h:52px; --ink:#222; --blue:#0047AB; --blue2:#2E6FD8; --line:#eee; --soft:#fafafa; }
-  html{ scroll-behavior:smooth; }
-  html,body{ overflow:visible; height:auto; color:var(--ink); background:#fff;
-    -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
-  body{ font-size:17px; line-height:1.55; }
-  .skip-link{ position:absolute; left:-9999px; top:0; background:var(--blue); color:#fff; padding:10px 16px; z-index:3000; border-radius:0 0 12px 0; }
-  .skip-link:focus{ left:0; }
-  nav{ position:sticky; top:0; background:rgba(255,255,255,.94); border-bottom:1px solid var(--line);
-    padding:8px 12px; display:flex; justify-content:center; flex-wrap:wrap; gap:2px 6px; }
-  nav a{ margin:0; padding:8px 14px; border-radius:999px; font-size:15px; font-weight:600; color:var(--ink); }
-  nav a:hover{ color:var(--blue); background:#f1f6ff; }
-  nav a::after{ display:none; }
-  section{ display:block; height:auto; min-height:0; overflow:visible; padding:88px 20px;
-    scroll-margin-top:64px; text-align:center; }
-  section::after{ display:none; }
-  section:nth-of-type(even){ background:var(--soft); }
-  #home{ padding:0; background:#fff; }
-  .hero-section{ background-attachment:scroll,scroll; padding:120px 20px 72px; }
-  header h1{ font-size:clamp(44px,7vw,72px); letter-spacing:-.02em; line-height:1.05; margin:0 0 16px; }
-  .hero-content p{ font-size:clamp(17px,2.4vw,21px); line-height:1.5; max-width:820px; margin:0 auto; }
-  .hero-buttons{ display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:28px; }
-  .btn-primary,.btn-secondary{ border-radius:999px !important; padding:12px 24px !important; font-weight:600; text-decoration:none; }
-  .btn-primary{ background:var(--blue) !important; color:#fff !important; border:1px solid var(--blue) !important; }
-  .btn-primary:hover{ background:var(--blue2) !important; }
-  .btn-secondary{ background:transparent !important; color:#fff !important; border:1px solid rgba(255,255,255,.7) !important; }
-  .band.glass-box{ backdrop-filter:none; -webkit-backdrop-filter:none; max-width:980px; margin:48px auto 0;
-    border-radius:24px; padding:32px clamp(20px,4vw,44px); text-align:left; font-size:17px; line-height:1.65; }
-  h2{ font-size:clamp(34px,5vw,52px); letter-spacing:-.02em; line-height:1.1; margin:0 0 36px; color:#111; }
-  h3{ letter-spacing:-.01em; }
-  p,li{ line-height:1.6; }
-  a{ color:var(--blue); }
-  a:focus-visible,button:focus-visible{ outline:3px solid var(--blue2); outline-offset:2px; }
-  #career::before{ position:absolute; top:0; background:linear-gradient(rgba(255,255,255,.93),rgba(255,255,255,.93)),url('careerback.jpg');
-    background-size:cover; background-position:center; }
-  .role-card,.frost-card,.project-card,.testimonial,.modal-card{ border-radius:20px; }
-  .role-card{ box-shadow:0 2px 14px rgba(0,0,0,.05); }
-  .frost-card{ backdrop-filter:none; -webkit-backdrop-filter:none; background:#1B2A41; box-shadow:0 8px 28px rgba(0,0,0,.18); }
-  .frost-btn,.role-btn,.black-btn,#loadMoreCerts,#loadMoreBtn,#loadMoreProjects{ border-radius:999px; }
-  .brands-scroller,.timeline{ border-radius:20px; }
-  .brands-track{ animation-duration:40s; }
-  img{ max-width:100%; }
-  .map-iframe{ width:100%; border-radius:16px; }
-  .modal-card{ box-shadow:0 16px 48px rgba(0,0,0,.22); }
-  .hero-content,.reveal-seed,section{ opacity:1 !important; transform:none !important; filter:none !important; animation:none !important; }
-  @media (max-width:768px){
-    section{ padding:56px 16px; }
-    .hero-section{ padding:72px 16px 48px; }
-    nav a{ padding:7px 10px; font-size:14px; }
-    .modal-card{ grid-template-columns:1fr; }
-    .modal-img{ width:88px; height:88px; }
-  }
-  @media (prefers-reduced-motion:reduce){
-    html{ scroll-behavior:auto; }
-    .brands-track{ animation:none; }
-    *{ transition:none !important; }
-  }
-  </style>
+<style id="berserk">
+:root{--ink:#0a0f24;--cobalt:#0047ab;--violet:#6d28d9;--coral:#ff5c39;--gold:#ffb020;--mint:#0e9f8a;--rose:#e11d63}
+*{box-sizing:border-box}
+html,body{background:#070b1f}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:#ffb020;color:#0a0f24}
+/* floating glass nav */
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 24px);padding:8px;border-radius:999px;background:rgba(10,15,36,.93);border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 50px rgba(0,0,0,.35);display:flex;justify-content:center;gap:2px;overflow-x:auto;scrollbar-width:none;z-index:1000}
+nav::-webkit-scrollbar{display:none}
+nav a{margin:0;padding:9px 16px;border-radius:999px;color:#dbe4ff;font-size:14px;font-weight:650;white-space:nowrap;transition:background .25s,color .25s,transform .25s}
+nav a::after{display:none}
+nav a:hover{color:#fff;background:rgba(255,255,255,.12)}
+nav a.active{color:#0a0f24;background:linear-gradient(90deg,#ffd166,#ff8a5c);box-shadow:0 6px 20px rgba(255,140,60,.35)}
+:root{--nav-h:0px}
+section{height:100dvh;min-height:100dvh;padding:110px 22px 90px;scrollbar-width:thin}
+section.enter{animation:roomIn .55s cubic-bezier(.22,1,.36,1)}
+@keyframes roomIn{from{opacity:0;transform:translateY(26px) scale(.995)}to{opacity:1;transform:none}}
+section>h2,section h2:first-of-type{font-size:clamp(42px,6vw,76px)!important;line-height:.95;letter-spacing:-.04em;font-weight:850;margin:10px auto 34px;max-width:1100px}
+#career>h2{color:#14102e}#education>h2{color:#063b33}#projects>h2{color:#fff}#rewards>h2{color:#fff}#certifications>h2{color:#10215c}#comments>h2{color:#3d0a24}
+/* rooms */
+#home{background:radial-gradient(900px 520px at 15% 0%,rgba(109,40,217,.55),transparent 60%),radial-gradient(900px 560px at 90% 15%,rgba(0,119,255,.5),transparent 60%),radial-gradient(700px 500px at 50% 110%,rgba(255,92,57,.35),transparent 60%),linear-gradient(160deg,#070b1f,#0b1440 55%,#160b38)}
+#home.hero-section{background-image:radial-gradient(900px 520px at 15% 0%,rgba(109,40,217,.55),transparent 60%),radial-gradient(900px 560px at 90% 15%,rgba(0,119,255,.5),transparent 60%),radial-gradient(700px 500px at 50% 110%,rgba(255,92,57,.35),transparent 60%),linear-gradient(160deg,#070b1f,#0b1440 55%,#160b38)}
+.hero-content{max-width:1080px}
+header h1,.hero-content h1{font-size:clamp(64px,11vw,138px);line-height:.9;letter-spacing:-.05em;font-weight:900;background:linear-gradient(92deg,#fff 20%,#9ec5ff 45%,#ffd166 75%,#ff8a5c);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;margin:24px 0 18px}
+.hero-content p{font-size:clamp(17px,2.2vw,23px);line-height:1.55;color:#e6ecff;font-weight:550}
+.btn-primary{background:linear-gradient(90deg,#ffd166,#ff8a5c)!important;color:#0a0f24!important;border:0!important;box-shadow:0 14px 34px rgba(255,140,60,.35)}
+.btn-secondary{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.45)!important;color:#fff!important}
+.hero-buttons a{padding:15px 32px;font-size:16px}
+.hero-buttons a:hover{transform:translateY(-3px) scale(1.02)}
+.glass-box{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:28px;backdrop-filter:none;box-shadow:0 30px 80px rgba(0,0,0,.35);text-align:left;font-style:normal}
+.band{background:transparent}
+#career{background:radial-gradient(800px 480px at 90% 0%,rgba(255,176,32,.28),transparent 60%),radial-gradient(800px 520px at 0% 100%,rgba(255,92,57,.18),transparent 60%),linear-gradient(165deg,#fff8ec,#ffeedd 55%,#fff3e2)}
+#career::before{display:none}
+#education{background:radial-gradient(820px 500px at 0% 0%,rgba(14,159,138,.25),transparent 60%),radial-gradient(820px 520px at 100% 100%,rgba(0,119,255,.18),transparent 60%),linear-gradient(165deg,#eafff8,#e2f6ef 55%,#e8f4ff)}
+#projects{background:radial-gradient(900px 540px at 85% 0%,rgba(0,119,255,.35),transparent 60%),radial-gradient(760px 500px at 0% 100%,rgba(109,40,217,.4),transparent 60%),linear-gradient(165deg,#050816,#0a1233 60%,#120a33);color:#fff}
+#rewards{background:radial-gradient(820px 520px at 50% 0%,rgba(225,29,99,.4),transparent 62%),linear-gradient(165deg,#24052e,#3d0a3a 60%,#1c0530);color:#fff}
+#certifications{background:radial-gradient(860px 520px at 10% 0%,rgba(0,119,255,.22),transparent 60%),radial-gradient(760px 500px at 95% 100%,rgba(109,40,217,.2),transparent 60%),linear-gradient(165deg,#eef4ff,#e6efff 55%,#f1eaff)}
+#comments{background:radial-gradient(840px 520px at 90% 0%,rgba(225,29,99,.2),transparent 60%),linear-gradient(165deg,#fff1f5,#ffe4ec 55%,#fff6ec)}
+/* cards */
+.role-card,.project-card{border-radius:26px!important;border:1px solid rgba(10,15,36,.07)!important;box-shadow:0 24px 60px rgba(10,15,36,.12)!important;background:#fff!important;transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}
+.role-card:hover,.project-card:hover{transform:translateY(-5px);box-shadow:0 34px 80px rgba(10,15,36,.18)!important}
+#projects .project-card{box-shadow:0 30px 80px rgba(0,0,0,.45)!important}
+.role-title{letter-spacing:-.02em}
+.timeline{background:rgba(10,15,36,.92)!important;border-radius:22px!important;padding:20px 14px 34px!important;box-shadow:0 24px 60px rgba(10,15,36,.25)!important}
+.timeline .year{background:rgba(255,255,255,.1);color:#e6ecff;border-color:rgba(255,255,255,.2)}
+.timeline .year.active{background:linear-gradient(90deg,#ffd166,#ff8a5c);color:#0a0f24;border-color:transparent}
+.brands-scroller{border-radius:22px!important;box-shadow:0 18px 44px rgba(10,15,36,.1)!important}
+.impact{border-radius:18px!important}
+.impact b{font-size:36px!important}
+.frost-card{border-radius:26px!important;opacity:1!important;transform:none!important}
+#certifications .frost-card{background:linear-gradient(160deg,#ffffff,#eef3ff)!important;color:#14204d!important;box-shadow:0 24px 56px rgba(16,33,92,.14)!important;border:1px solid rgba(16,33,92,.08)!important}
+#certifications .frost-card *{color:#26336b!important}
+#certifications .testimonial-name{color:#0a1440!important}
+#comments .frost-card{background:linear-gradient(165deg,#2a0a2e,#4a1030)!important;color:#fff!important;box-shadow:0 28px 64px rgba(61,10,36,.28)!important}
+#comments .frost-card *{color:#ffe9f2!important}
+#comments .testimonial-name{color:#fff!important}
+.frost-btn,#loadMoreBtn,#loadMoreCerts,#loadMoreProjects{border-radius:999px!important;padding:14px 30px!important;font-weight:800!important;background:linear-gradient(90deg,#ffd166,#ff8a5c)!important;color:#0a0f24!important;border:0!important;box-shadow:0 14px 34px rgba(255,140,60,.3);cursor:pointer}
+#rewards img{border-radius:24px;box-shadow:0 40px 100px rgba(0,0,0,.55),0 0 0 6px rgba(255,209,102,.35)}
 
-  <style>
-  /* index100 polish pass 2 — Apple-level restraint, same theme, zero new requests */
-  ::selection{ background:#A9C6F2; color:#111; }
-  section>h2::after{ content:""; display:block; width:56px; height:4px; border-radius:2px;
-    background:linear-gradient(90deg,#0047AB,#6FA0EA); margin:18px auto 0; }
-  .role-card,.project-card,.testimonial{ transition:transform .18s ease,box-shadow .18s ease; }
-  .role-card:hover,.project-card:hover{ transform:translateY(-2px); box-shadow:0 10px 30px rgba(0,71,171,.10); }
-  .year{ border-radius:999px; }
-  .year.active{ background:#0047AB; border-color:#0047AB; color:#fff; }
-  .year.active::after{ background:#0047AB; }
-  .cursor{ background:#0047AB; }
-  .bar div{ background:linear-gradient(90deg,#0047AB,#2E6FD8); border-radius:4px; }
-  .brands-logo{ height:40px; }
-  .project-card img,.gdrc-column img{ border-radius:14px; }
-  .hero-section{ background-image:linear-gradient(to right,rgba(0,0,0,.45),rgba(0,0,0,.88)),url('IMG_5903.png'); }
-  footer.site-footer{ padding:40px 20px 56px; text-align:center; color:#555; font-size:14px; border-top:1px solid #eee; background:#fff; }
-  footer.site-footer a{ font-weight:600; text-decoration:none; }
-  @media (hover:none){ .role-card:hover,.project-card:hover{ transform:none; } }
-  @media print{ nav,.hero-buttons,button{ display:none !important; } section{ padding:24px 0; } }
-  </style>
+.timeline-track{background:rgba(255,255,255,.22)!important;top:auto;bottom:26px}
+.timeline .cursor{background:#ffd166!important;top:auto!important;bottom:24px}
+.timeline .year::after{top:auto;bottom:-22px;background:#8fa3bf;box-shadow:0 0 0 2px #11172e}
+.timeline .year.active::after{background:#ffd166}
+#certifications .frost-btn{color:#0a0f24!important}
+#loadMoreCerts{position:relative;left:50%;transform:translateX(-50%)}
+.hero-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:28px auto 0}
+.hero-chips span{padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#e6ecff;font-weight:700;font-size:14px}
+.hero-chips b{color:#ffd166}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:12px;font-weight:850;opacity:.65;margin-bottom:6px}
+/* finder + progress + hint */
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#ffd166,#ff5c39,#e11d63);z-index:1200;transition:width .15s linear}
+#finderBtn{position:fixed;right:18px;bottom:18px;z-index:1100;border:0;border-radius:999px;padding:14px 20px;font-weight:800;font-size:15px;color:#0a0f24;background:linear-gradient(90deg,#ffd166,#ff8a5c);box-shadow:0 18px 44px rgba(0,0,0,.35);cursor:pointer}
+#finderBtn:hover{transform:translateY(-2px)}
+#finder{position:fixed;inset:0;z-index:1300;display:none;align-items:flex-start;justify-content:center;padding:12vh 16px 16px;background:rgba(5,8,22,.62)}
+#finder.open{display:flex}
+.finder-box{width:min(680px,100%);background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 40px 110px rgba(0,0,0,.5);animation:roomIn .35s cubic-bezier(.22,1,.36,1)}
+.finder-box input{width:100%;border:0;outline:0;padding:22px 24px;font-size:20px;font-weight:650;color:#0a0f24}
+.finder-results{max-height:52vh;overflow:auto;border-top:1px solid #e8ecf7}
+.finder-results button{display:block;width:100%;text-align:left;border:0;background:#fff;padding:15px 22px;cursor:pointer;font-size:15px;color:#26336b}
+.finder-results button:hover,.finder-results button.sel{background:#eef3ff}
+.finder-results b{color:#0a0f24}.finder-results span{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#e11d63;font-weight:800;margin-bottom:3px}
+.finder-empty{padding:22px;color:#5b6b82}
+#keyHint{position:fixed;left:18px;bottom:18px;z-index:1100;color:rgba(255,255,255,.85);background:rgba(10,15,36,.72);border:1px solid rgba(255,255,255,.16);padding:9px 14px;border-radius:999px;font-size:12.5px;font-weight:650}
+.highlight-flash{outline:4px solid #ffb020!important;outline-offset:4px;transition:outline-color 1.2s}
+a:focus-visible,button:focus-visible{outline:3px solid #ffb020;outline-offset:3px}
+@media(max-width:760px){
+ nav{top:10px;justify-content:flex-start;padding:6px}
+ nav a{padding:8px 13px;font-size:13.5px}
+ section{padding:92px 14px 96px}
+ header h1,.hero-content h1{font-size:clamp(56px,17vw,84px)}
+ .glass-box{padding:24px 20px;font-size:16px}
+ #keyHint{display:none}
+ #finderBtn{right:14px;bottom:14px;padding:13px 17px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
   <!-- Fallback if JS fails: ensure hero text stays visible -->
@@ -1389,8 +1406,7 @@
   </noscript>
 
   <!-- NAVIGATION -->
-  <a class="skip-link" href="#home">Skip to content</a>
-  <nav aria-label="Primary">
+  <nav>
     <a href="#home">Home</a>
     <a href="#career">Career</a>
     <a href="#education">Education</a>
@@ -1448,25 +1464,25 @@
       <div class="brands-title">Brands associated with</div>
       <div class="brands-scroller" aria-label="Associated brands">
         <div class="brands-track">
-          <img src="Chemtex.png" class="brands-logo" alt="Chemtex Speciality Limited" loading="lazy" decoding="async">
-          <img src="SIIB.png" class="brands-logo" alt="Symbiosis Institute of International Business" loading="lazy" decoding="async">
-          <img src="KPMG.png" class="brands-logo" alt="KPMG India" loading="lazy" decoding="async">
-          <img src="sail.png" class="brands-logo" alt="S.A.i.L" loading="lazy" decoding="async">
-          <img src="MnM.png" class="brands-logo" alt="MarketsandMarkets Research" loading="lazy" decoding="async">
-          <img src="LT.jpeg" class="brands-logo" alt="L&T Financial Services" loading="lazy" decoding="async">
-          <img src="GDRC.png" class="brands-logo" alt="GlobalData Research Centre" loading="lazy" decoding="async">
-          <img src="EVS.png" class="brands-logo" alt="Evalueserve" loading="lazy" decoding="async">
-          <img src="MSCI.png" class="brands-logo" alt="MSCI Inc." loading="lazy" decoding="async">
+          <img loading="lazy" decoding="async" src="Chemtex.png" class="brands-logo" alt="Chemtex Speciality Limited">
+          <img loading="lazy" decoding="async" src="SIIB.png" class="brands-logo" alt="Symbiosis Institute of International Business">
+          <img loading="lazy" decoding="async" src="KPMG.png" class="brands-logo" alt="KPMG India">
+          <img loading="lazy" decoding="async" src="sail.png" class="brands-logo" alt="S.A.i.L">
+          <img loading="lazy" decoding="async" src="MnM.png" class="brands-logo" alt="MarketsandMarkets Research">
+          <img loading="lazy" decoding="async" src="LT.jpeg" class="brands-logo" alt="L&T Financial Services">
+          <img loading="lazy" decoding="async" src="GDRC.png" class="brands-logo" alt="GlobalData Research Centre">
+          <img loading="lazy" decoding="async" src="EVS.png" class="brands-logo" alt="Evalueserve">
+          <img loading="lazy" decoding="async" src="MSCI.png" class="brands-logo" alt="MSCI Inc.">
           <!-- duplicate for seamless loop -->
-          <img src="Chemtex.png" class="brands-logo" alt="Chemtex Speciality Limited" loading="lazy" decoding="async">
-          <img src="SIIB.png" class="brands-logo" alt="Symbiosis Institute of International Business" loading="lazy" decoding="async">
-          <img src="KPMG.png" class="brands-logo" alt="KPMG India" loading="lazy" decoding="async">
-          <img src="MnM.png" class="brands-logo" alt="MarketsandMarkets Research" loading="lazy" decoding="async">
-          <img src="LT.jpeg" class="brands-logo" alt="L&T Financial Services" loading="lazy" decoding="async">
-          <img src="sail.png" class="brands-logo" alt="S.A.I.L" loading="lazy" decoding="async">
-          <img src="GDRC.png" class="brands-logo" alt="GlobalData Research Centre" loading="lazy" decoding="async">
-          <img src="EVS.png" class="brands-logo" alt="Evalueserve" loading="lazy" decoding="async">
-          <img src="MSCI.png" class="brands-logo" alt="MSCI Inc." loading="lazy" decoding="async">
+          <img loading="lazy" decoding="async" src="Chemtex.png" class="brands-logo" alt="Chemtex Speciality Limited">
+          <img loading="lazy" decoding="async" src="SIIB.png" class="brands-logo" alt="Symbiosis Institute of International Business">
+          <img loading="lazy" decoding="async" src="KPMG.png" class="brands-logo" alt="KPMG India">
+          <img loading="lazy" decoding="async" src="MnM.png" class="brands-logo" alt="MarketsandMarkets Research">
+          <img loading="lazy" decoding="async" src="LT.jpeg" class="brands-logo" alt="L&T Financial Services">
+          <img loading="lazy" decoding="async" src="sail.png" class="brands-logo" alt="S.A.I.L">
+          <img loading="lazy" decoding="async" src="GDRC.png" class="brands-logo" alt="GlobalData Research Centre">
+          <img loading="lazy" decoding="async" src="EVS.png" class="brands-logo" alt="Evalueserve">
+          <img loading="lazy" decoding="async" src="MSCI.png" class="brands-logo" alt="MSCI Inc.">
         </div>
       </div>
     </div>
@@ -1751,7 +1767,7 @@
     <!-- POST-TIMELINE ROLE CARDS -->
     <div class="role-card" aria-labelledby="msci-role-title">
       <div class="role-header">
-        <img src="MSCI.png" alt="MSCI logo" class="role-logo" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="MSCI.png" alt="MSCI logo" class="role-logo">
         <div>
           <h3 id="msci-role-title" class="role-title">Senior Associate (Data Operations), MSCI Inc.</h3>
           <p class="role-meta">October 2024 – Present · ESG Operations · AI First Data Collection Modernization</p>
@@ -1787,23 +1803,23 @@
             <div style="width:15%; background:#B8BEC8"></div>
           </div>
           <div class="week-legend">
-            <span><i style="background:#0047AB"></i><img src="postgres.png" alt="" class="legend-icon" loading="lazy" decoding="async">PostgreSQL<em>25%</em></span>
-            <span><i style="background:#2E6FD8"></i><img src="excel.png" alt="" class="legend-icon" loading="lazy" decoding="async">Advanced Excel<em>25%</em></span>
-            <span><i style="background:#6FA0EA"></i><img src="jupyter.png" alt="" class="legend-icon" loading="lazy" decoding="async">Jupyter<em>15%</em></span>
-            <span><i style="background:#A9C6F2"></i><img src="powerbi.png" alt="" class="legend-icon" loading="lazy" decoding="async">Power BI<em>10%</em></span>
-            <span><i style="background:#1B2A41"></i><img src="miro.png" alt="" class="legend-icon" loading="lazy" decoding="async">Miro<em>10%</em></span>
+            <span><i style="background:#0047AB"></i><img loading="lazy" decoding="async" src="postgres.png" alt="" class="legend-icon">PostgreSQL<em>25%</em></span>
+            <span><i style="background:#2E6FD8"></i><img loading="lazy" decoding="async" src="excel.png" alt="" class="legend-icon">Advanced Excel<em>25%</em></span>
+            <span><i style="background:#6FA0EA"></i><img loading="lazy" decoding="async" src="jupyter.png" alt="" class="legend-icon">Jupyter<em>15%</em></span>
+            <span><i style="background:#A9C6F2"></i><img loading="lazy" decoding="async" src="powerbi.png" alt="" class="legend-icon">Power BI<em>10%</em></span>
+            <span><i style="background:#1B2A41"></i><img loading="lazy" decoding="async" src="miro.png" alt="" class="legend-icon">Miro<em>10%</em></span>
             <span><i style="background:#B8BEC8"></i>Other tools<em>15%</em></span>
           </div>
-          <div class="week-others"><span><img src="postman.png" alt="" class="legend-icon" loading="lazy" decoding="async">Postman 5%</span><span><img src="loop.png" alt="" class="legend-icon" loading="lazy" decoding="async">Microsoft Loop 5%</span><span><img src="whiteboard.png" alt="" class="legend-icon" loading="lazy" decoding="async">Microsoft Whiteboard 2%</span><span><img src="jira.png" alt="" class="legend-icon" loading="lazy" decoding="async">Jira Sprints 2%</span><span>Others 1%</span></div>
+          <div class="week-others"><span><img loading="lazy" decoding="async" src="postman.png" alt="" class="legend-icon">Postman 5%</span><span><img loading="lazy" decoding="async" src="loop.png" alt="" class="legend-icon">Microsoft Loop 5%</span><span><img loading="lazy" decoding="async" src="whiteboard.png" alt="" class="legend-icon">Microsoft Whiteboard 2%</span><span><img loading="lazy" decoding="async" src="jira.png" alt="" class="legend-icon">Jira Sprints 2%</span><span>Others 1%</span></div>
         </div>
 
         <!-- Toolkit (grouped; no skill levels implied) -->
         <div class="chips">
           <h4>Toolkit</h4>
           <div class="chip-group"><span>AI &amp; Agents</span><div class="chip-list"><span class="chip">Claude</span><span class="chip">Claude Skills</span><span class="chip">Cursor</span><span class="chip">MCP connectors</span><span class="chip">Claude Design</span></div></div>
-          <div class="chip-group"><span>Data</span><div class="chip-list"><span class="chip"><img src="postgres.png" alt="" class="chip-icon" loading="lazy" decoding="async">PostgreSQL</span><span class="chip"><img src="excel.png" alt="" class="chip-icon" loading="lazy" decoding="async">Advanced Excel</span><span class="chip"><img src="jupyter.png" alt="" class="chip-icon" loading="lazy" decoding="async">Jupyter</span><span class="chip">Python / pandas</span></div></div>
-          <div class="chip-group"><span>BI &amp; Design</span><div class="chip-list"><span class="chip"><img src="powerbi.png" alt="" class="chip-icon" loading="lazy" decoding="async">Power BI / DAX</span><span class="chip"><img src="miro.png" alt="" class="chip-icon" loading="lazy" decoding="async">Miro</span><span class="chip">Figma</span></div></div>
-          <div class="chip-group"><span>Delivery</span><div class="chip-list"><span class="chip"><img src="jira.png" alt="" class="chip-icon" loading="lazy" decoding="async">Jira</span><span class="chip"><img src="postman.png" alt="" class="chip-icon" loading="lazy" decoding="async">Postman</span><span class="chip"><img src="loop.png" alt="" class="chip-icon" loading="lazy" decoding="async">Microsoft Loop</span><span class="chip"><img src="whiteboard.png" alt="" class="chip-icon" loading="lazy" decoding="async">Microsoft Whiteboard</span><span class="chip">Confluence</span></div></div>
+          <div class="chip-group"><span>Data</span><div class="chip-list"><span class="chip"><img loading="lazy" decoding="async" src="postgres.png" alt="" class="chip-icon">PostgreSQL</span><span class="chip"><img loading="lazy" decoding="async" src="excel.png" alt="" class="chip-icon">Advanced Excel</span><span class="chip"><img loading="lazy" decoding="async" src="jupyter.png" alt="" class="chip-icon">Jupyter</span><span class="chip">Python / pandas</span></div></div>
+          <div class="chip-group"><span>BI &amp; Design</span><div class="chip-list"><span class="chip"><img loading="lazy" decoding="async" src="powerbi.png" alt="" class="chip-icon">Power BI / DAX</span><span class="chip"><img loading="lazy" decoding="async" src="miro.png" alt="" class="chip-icon">Miro</span><span class="chip">Figma</span></div></div>
+          <div class="chip-group"><span>Delivery</span><div class="chip-list"><span class="chip"><img loading="lazy" decoding="async" src="jira.png" alt="" class="chip-icon">Jira</span><span class="chip"><img loading="lazy" decoding="async" src="postman.png" alt="" class="chip-icon">Postman</span><span class="chip"><img loading="lazy" decoding="async" src="loop.png" alt="" class="chip-icon">Microsoft Loop</span><span class="chip"><img loading="lazy" decoding="async" src="whiteboard.png" alt="" class="chip-icon">Microsoft Whiteboard</span><span class="chip">Confluence</span></div></div>
         </div>
 
         <a href="#proj-msci" class="role-btn">View important projects →</a>
@@ -1812,7 +1828,7 @@
 
     <div class="role-card" aria-labelledby="evs-role-title">
     <div class="role-header">
-      <img src="EVS.png" alt="EVS logo" class="role-logo" loading="lazy" decoding="async">
+      <img loading="lazy" decoding="async" src="EVS.png" alt="EVS logo" class="role-logo">
       <div>
         <h3 id="evs-role-title" class="role-title">Senior Analyst, Evalueserve India</h3>
         <p class="role-meta">August 2021 - October 2024</p>
@@ -1842,13 +1858,13 @@
           <div style="width:5%; background:#B8BEC8"></div>
         </div>
         <div class="week-legend">
-          <span><i style="background:#0047AB"></i><img src="excel.png" alt="Microsoft Excel" class="legend-icon" loading="lazy" decoding="async">Advanced Microsoft Excel<em>25%</em></span>
-          <span><i style="background:#2E6FD8"></i><img src="powerbi.png" alt="Power BI" class="legend-icon" loading="lazy" decoding="async">Data Visualisation (Power BI)<em>20%</em></span>
-          <span><i style="background:#6FA0EA"></i><img src="powerautomate.png" alt="Power Automate (Desktop)" class="legend-icon" loading="lazy" decoding="async">Power Automate (Desktop)<em>20%</em></span>
-          <span><i style="background:#A9C6F2"></i><img src="webscraper.png" alt="WebScrapper" class="legend-icon" loading="lazy" decoding="async">WebScrapper<em>15%</em></span>
-          <span><i style="background:#1B2A41"></i><img src="tableau.png" alt="Tableau" class="legend-icon" loading="lazy" decoding="async">Tableau<em>5%</em></span>
-          <span><i style="background:#5B6B82"></i><img src="sp.png" alt="S&P CapIQ" class="legend-icon" loading="lazy" decoding="async">S&P CapIQ<em>5%</em></span>
-          <span><i style="background:#8FA3BF"></i><img src="factiva.png" alt="Factiva" class="legend-icon" loading="lazy" decoding="async">Factiva<em>5%</em></span>
+          <span><i style="background:#0047AB"></i><img loading="lazy" decoding="async" src="excel.png" alt="Microsoft Excel" class="legend-icon">Advanced Microsoft Excel<em>25%</em></span>
+          <span><i style="background:#2E6FD8"></i><img loading="lazy" decoding="async" src="powerbi.png" alt="Power BI" class="legend-icon">Data Visualisation (Power BI)<em>20%</em></span>
+          <span><i style="background:#6FA0EA"></i><img loading="lazy" decoding="async" src="powerautomate.png" alt="Power Automate (Desktop)" class="legend-icon">Power Automate (Desktop)<em>20%</em></span>
+          <span><i style="background:#A9C6F2"></i><img loading="lazy" decoding="async" src="webscraper.png" alt="WebScrapper" class="legend-icon">WebScrapper<em>15%</em></span>
+          <span><i style="background:#1B2A41"></i><img loading="lazy" decoding="async" src="tableau.png" alt="Tableau" class="legend-icon">Tableau<em>5%</em></span>
+          <span><i style="background:#5B6B82"></i><img loading="lazy" decoding="async" src="sp.png" alt="S&P CapIQ" class="legend-icon">S&P CapIQ<em>5%</em></span>
+          <span><i style="background:#8FA3BF"></i><img loading="lazy" decoding="async" src="factiva.png" alt="Factiva" class="legend-icon">Factiva<em>5%</em></span>
           <span><i style="background:#B8BEC8"></i>Others<em>5%</em></span>
         </div>
       </div>
@@ -1862,7 +1878,7 @@
 
       <div class="role-card" aria-labelledby="gdrc-role-title">
     <div class="role-header">
-      <img src="GDRC.png" alt="GDRC logo" class="role-logo" loading="lazy" decoding="async">
+      <img loading="lazy" decoding="async" src="GDRC.png" alt="GDRC logo" class="role-logo">
       <div>
         <h3 id="gdrc-role-title" class="role-title">Senior Research Analyst, GlobalData Research Centre (GDRC)</h3>
         <p class="role-meta">February 2020 – August 2021</p>
@@ -1885,10 +1901,10 @@
            <div style="width:5%; background:#B8BEC8"></div>
          </div>
          <div class="week-legend">
-           <span><i style="background:#0047AB"></i><img src="excel.png" alt="Microsoft Excel" class="legend-icon" loading="lazy" decoding="async">Microsoft Excel<em>35%</em></span>
-           <span><i style="background:#2E6FD8"></i><img src="tableau.png" alt="Tableau" class="legend-icon" loading="lazy" decoding="async">Tableau<em>25%</em></span>
-           <span><i style="background:#6FA0EA"></i><img src="googledata.png" alt="Google Data Studio / Looker Studio" class="legend-icon" loading="lazy" decoding="async">Google Data Studio / Looker Studio<em>20%</em></span>
-           <span><i style="background:#A9C6F2"></i><img src="powerpoint.png" alt="Microsoft PowerPoint / Word" class="legend-icon" loading="lazy" decoding="async">Microsoft PowerPoint / Word<em>15%</em></span>
+           <span><i style="background:#0047AB"></i><img loading="lazy" decoding="async" src="excel.png" alt="Microsoft Excel" class="legend-icon">Microsoft Excel<em>35%</em></span>
+           <span><i style="background:#2E6FD8"></i><img loading="lazy" decoding="async" src="tableau.png" alt="Tableau" class="legend-icon">Tableau<em>25%</em></span>
+           <span><i style="background:#6FA0EA"></i><img loading="lazy" decoding="async" src="googledata.png" alt="Google Data Studio / Looker Studio" class="legend-icon">Google Data Studio / Looker Studio<em>20%</em></span>
+           <span><i style="background:#A9C6F2"></i><img loading="lazy" decoding="async" src="powerpoint.png" alt="Microsoft PowerPoint / Word" class="legend-icon">Microsoft PowerPoint / Word<em>15%</em></span>
            <span><i style="background:#B8BEC8"></i>Others<em>5%</em></span>
          </div>
        </div>
@@ -1904,128 +1920,128 @@
           
               <div class="mention">
                 <a href="https://www.bloomberg.com/news/articles/2020-05-05/italy-leads-power-demand-recovery-as-europe-starts-to-reopen" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=bloomberg.com" alt="Bloomberg" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=bloomberg.com" alt="Bloomberg">
                   <span>Bloomberg</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://www.zawya.com/en/business/covid-19-disrupts-global-solar-pv-supply-chain-globaldata-f64u26t8" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=zawya.com" alt="Zawya" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=zawya.com" alt="Zawya">
                   <span>Zawya (1)</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://www.zawya.com/en/business/manufacturing-firms-repurpose-facilities-to-combat-covid-19-q1siyjyk" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=zawya.com" alt="Zawya" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=zawya.com" alt="Zawya">
                   <span>Zawya (2)</span>
                 </a>
               </div>
 
               <div class="mention">
                 <a href="https://www.zawya.com/en/business/covid-19-likely-to-impact-short-term-development-of-renewables-in-middle-east-e109zw6p" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=zawya.com" alt="Zawya" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=zawya.com" alt="Zawya">
                   <span>Zawya (3)</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://www.smart-energy.com/top-stories/globaldata-explores-the-impact-of-covid-19-on-the-energy-sector/" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=smart-energy.com" alt="SEI" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=smart-energy.com" alt="SEI">
                   <span>SEI</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://www.energetica-india.net/news/wind-project-approval-delays-to-hamper-uk-from-achieving-offshore-capacity-globaldata" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=energetica-india.net" alt="Energetica" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=energetica-india.net" alt="Energetica">
                   <span>Energetica</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://www.windsystemsmag.com/globaldata-spanish-turbine-manufacturers-get-back-to-business/" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=windsystemsmag.com" alt="Wind Systems Magazine" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=windsystemsmag.com" alt="Wind Systems Magazine">
                   <span>Wind Systems Magazine</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://pes.eu.com/press-releases/indias-silicon-pv-manufacturer-provides-noble-response-to-covid-19-outbreak-by-aspiring-to-join-hands-with-ventilator-manufacturers-says-globaldata/" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=pes.eu.com" alt="PES" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=pes.eu.com" alt="PES">
                   <span>PES</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://solarquarter.com/2020/12/01/ecuador-could-achieve-optimistic-400mw-solar-pv-capacity-by-2030/" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=solarquarter.com" alt="Solar Quarter" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=solarquarter.com" alt="Solar Quarter">
                   <span>Solar Quarter (1)</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://www.saurenergy.com/solar-energy-news/bangladesh-module-manufacturers-need-stimulus-to-maintain-operations-globaldata" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=saurenergy.com" alt="Saur Energy" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=saurenergy.com" alt="Saur Energy">
                   <span>Saur Energy</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://solarquarter.com/2020/07/22/malaysia-bets-on-large-scale-solar-pv-to-revive-covid-19-hit-economy-globaldata/" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=solarquarter.com" alt="Solar Quarter" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=solarquarter.com" alt="Solar Quarter">
                   <span>Solar Quarter (2)</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://www.powerengineeringint.com/coal-fired/spains-remaining-coal-fired-plants-likely-to-be-phased-out-by-2025/" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=powerengineeringint.com" alt="PEI" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=powerengineeringint.com" alt="PEI">
                   <span>PEI</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://www.hydroreview.com/business-finance/business/moroccos-capacity-mix-to-be-52-renewables-by-2030/#gref" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=hydroreview.com" alt="Hydro Review" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=hydroreview.com" alt="Hydro Review">
                   <span>Hydro Review</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://www.sonnenseite.com/en/politics/germany-goes-aggressive-on-renewables-with-the-latest-amendment-of-the-eeg-asking-for-highly-optimistic-annual-re-additions-says-globaldata/" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=sonnenseite.com" alt="Sonnenseite" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=sonnenseite.com" alt="Sonnenseite">
                   <span>Sonnenseite</span>
                 </a>
               </div>
           
               <div class="mention">
-                <a href="https://www.globaldata.com/post-covid-19-transition-heating-cooling-and-transport-sectors-should-complement-renewables-impressive-growth-story-says-globaldata/" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=greencarcongress.com" alt="Green Car Congress" loading="lazy" decoding="async">
+                <a aria-disabled="true" title="Article link no longer available">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=greencarcongress.com" alt="Green Car Congress">
                   <span>Green Car Congress</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://www.offshore-energy.biz/taiwan-to-become-second-largest-apac-offshore-wind-market/" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=offshore-energy.biz" alt="Offshore Wind Energy" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=offshore-energy.biz" alt="Offshore Wind Energy">
                   <span>Offshore Wind Energy</span>
                 </a>
               </div>
           
               <div class="mention">
                 <a href="https://renewablesnow.com/news/bangladesh-backs-renewables-energy-efficiency-through-usd-2187m-fund-697528/" target="_blank" rel="noopener">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=renewablesnow.com" alt="Renewables Now" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=renewablesnow.com" alt="Renewables Now">
                   <span>Renewables Now</span>
                 </a>
               </div>
           
               <div class="mention">
-                <span class="mention-static" title="Original article no longer available">
-                  <img src="https://www.google.com/s2/favicons?sz=24&domain=evwind.es" alt="EV Wind" loading="lazy" decoding="async">
+                <a href="https://www.evwind.es/2020/09/16/wind-power-concentrated-solar-power-and-photovoltaic-energy-potential-in-chile-stands-out/77204" target="_blank" rel="noopener">
+                  <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?sz=24&domain=evwind.es" alt="EV Wind">
                   <span>EV Wind</span>
-                </span>
+                </a>
               </div>
             </div>
           </div>
@@ -2041,7 +2057,7 @@
     ================================== -->
     <div class="role-card" aria-labelledby="mnm-role-title">
       <div class="role-header">
-        <img src="MnM.png" alt="MarketsandMarkets logo" class="role-logo" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="MnM.png" alt="MarketsandMarkets logo" class="role-logo">
         <div>
           <h3 id="mnm-role-title" class="role-title">Strategic Growth Analyst, MarketsandMarkets Research Private Limited</h3>
           <p class="role-meta">November 2018 – January 2020</p>
@@ -2068,10 +2084,10 @@
             <div style="width:3%; background:#B8BEC8"></div>
           </div>
           <div class="week-legend">
-            <span><i style="background:#0047AB"></i><img src="excel.png" alt="Advanced Microsoft Excel" class="legend-icon" loading="lazy" decoding="async">Advanced Microsoft Excel<em>65%</em></span>
-            <span><i style="background:#2E6FD8"></i><img src="powerpoint.png" alt="Microsoft Word/PowerPoint" class="legend-icon" loading="lazy" decoding="async">Microsoft Word/PowerPoint<em>20%</em></span>
-            <span><i style="background:#6FA0EA"></i><img src="factiva.png" alt="Factiva" class="legend-icon" loading="lazy" decoding="async">Factiva<em>7%</em></span>
-            <span><i style="background:#A9C6F2"></i><img src="tableau.png" alt="Tableau" class="legend-icon" loading="lazy" decoding="async">Tableau<em>5%</em></span>
+            <span><i style="background:#0047AB"></i><img loading="lazy" decoding="async" src="excel.png" alt="Advanced Microsoft Excel" class="legend-icon">Advanced Microsoft Excel<em>65%</em></span>
+            <span><i style="background:#2E6FD8"></i><img loading="lazy" decoding="async" src="powerpoint.png" alt="Microsoft Word/PowerPoint" class="legend-icon">Microsoft Word/PowerPoint<em>20%</em></span>
+            <span><i style="background:#6FA0EA"></i><img loading="lazy" decoding="async" src="factiva.png" alt="Factiva" class="legend-icon">Factiva<em>7%</em></span>
+            <span><i style="background:#A9C6F2"></i><img loading="lazy" decoding="async" src="tableau.png" alt="Tableau" class="legend-icon">Tableau<em>5%</em></span>
             <span><i style="background:#B8BEC8"></i>Others<em>3%</em></span>
           </div>
         </div>
@@ -2086,13 +2102,13 @@
               <!-- Replace # with actual URLs when ready -->
               <div class="mention">
                 <a href="https://blog.marketsandmarkets.com/nsw-labor-pledges-state-owned-renewable-energy-company-to-power-three-million-homes-and-to-cut-down-the-states-carbon-emissions/" target="_blank" rel="noopener">
-                  <img src="MnM.png" alt="MnM" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="MnM.png" alt="MnM">
                   <span>NSW Labor pledges state-owned renewable energy company to power three million homes and to cut down the state’s carbon emissions</span>
                 </a>
               </div>
               <div class="mention">
                 <a href="https://blog.marketsandmarkets.com/total-eren-strengthens-its-renewable-energy-foothold-in-south-europe/" target="_blank" rel="noopener">
-                  <img src="MnM.png" alt="MnM" loading="lazy" decoding="async">
+                  <img loading="lazy" decoding="async" src="MnM.png" alt="MnM">
                   <span>Total Eren Strengthens Its Renewable Energy Foothold In South Europe</span>
                 </a>
               </div>
@@ -2110,7 +2126,7 @@
   <!-- Left: L&T Financial Services -->
   <div class="role-card triple-card">
     <div class="role-header">
-      <img src="LT.jpeg" alt="L&amp;T Financial Services logo" class="role-logo" loading="lazy" decoding="async">
+      <img loading="lazy" decoding="async" src="LT.jpeg" alt="L&amp;T Financial Services logo" class="role-logo">
       <div>
         <h3 class="role-title">Team Manager, L&amp;T Financial Services</h3>
         <p class="role-meta">May 2018 – November 2018</p>
@@ -2137,7 +2153,7 @@
   <!-- Center: Aglow Quality Testing Laboratories -->
   <div class="role-card triple-card">
     <div class="role-header">
-      <img src="aglow.jpeg" alt="Aglow Quality Testing Laboratories logo" class="role-logo" loading="lazy" decoding="async">
+      <img loading="lazy" decoding="async" src="aglow.jpeg" alt="Aglow Quality Testing Laboratories logo" class="role-logo">
       <div>
         <h3 class="role-title">Procurement Engineering Trainee, Aglow Quality Testing Laboratories Private Limited</h3>
         <p class="role-meta">May 2015 – January 2016</p>
@@ -2154,7 +2170,7 @@
   <!-- Right: Chemtex Speciality Limited -->
   <div class="role-card triple-card">
     <div class="role-header">
-      <img src="Chemtex.png" alt="Chemtex Speciality Limited logo" class="role-logo" loading="lazy" decoding="async">
+      <img loading="lazy" decoding="async" src="Chemtex.png" alt="Chemtex Speciality Limited logo" class="role-logo">
       <div>
         <h3 class="role-title">Sales and Service Engineer, Chemtex Speciality Limited</h3>
         <p class="role-meta">June 2014 – August 2014</p>
@@ -2173,7 +2189,7 @@
 <!-- KPMG Summer Internship (dark frozen card) -->
 <div class="frost-card" aria-labelledby="kpmg-role-title">
   <div class="role-header">
-    <img src="KPMG.png" alt="KPMG logo" class="role-logo" loading="lazy" decoding="async">
+    <img loading="lazy" decoding="async" src="KPMG.png" alt="KPMG logo" class="role-logo">
     <div>
       <h3 id="kpmg-role-title" class="role-title">Summer Internship, KPMG India</h3>
       <p class="role-meta">March 2017 – May 2017</p>
@@ -2252,7 +2268,7 @@
     <!-- Box 1: Class X -->
     <div class="role-card triple-card">
       <div class="role-header">
-        <img src="faps.png" alt="The Frank Anthony Public School logo" class="role-logo" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="faps.png" alt="The Frank Anthony Public School logo" class="role-logo">
         <div>
           <h3 class="role-title">The Frank Anthony Public School, Kolkata</h3>
           <p class="role-meta">171, Acharya Jagdish Chandra Bose Rd, Beniapukur, Kolkata, West Bengal 700014</p>
@@ -2269,7 +2285,7 @@
             </div>
           </div>
           <div class="gdrc-column">
-            <iframe title="Map" class="map-iframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            <iframe class="map-iframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
                     src="https://www.google.com/maps?q=The+Frank+Anthony+Public+School,+Kolkata&output=embed"></iframe>
             <a href="https://maps.app.goo.gl/bTdbVggNVAEMCYD29" class="role-btn" target="_blank" rel="noopener" style="margin-top:10px;display:inline-block;">View in maps</a>
           </div>
@@ -2280,7 +2296,7 @@
     <!-- Box 2: Class XII -->
     <div class="role-card triple-card">
       <div class="role-header">
-        <img src="faps.png" alt="The Frank Anthony Public School logo" class="role-logo" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="faps.png" alt="The Frank Anthony Public School logo" class="role-logo">
         <div>
           <h3 class="role-title">The Frank Anthony Public School, Kolkata</h3>
           <p class="role-meta">171, Acharya Jagdish Chandra Bose Rd, Beniapukur, Kolkata, West Bengal 700014</p>
@@ -2297,7 +2313,7 @@
             </div>
           </div>
           <div class="gdrc-column">
-            <iframe title="Map" class="map-iframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            <iframe class="map-iframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
                     src="https://www.google.com/maps?q=The+Frank+Anthony+Public+School,+Kolkata&output=embed"></iframe>
             <a href="https://maps.app.goo.gl/bTdbVggNVAEMCYD29" class="role-btn" target="_blank" rel="noopener" style="margin-top:10px;display:inline-block;">View in maps</a>
           </div>
@@ -2315,7 +2331,7 @@
   <!-- Heritage Institute of Technology -->
   <div class="role-card triple-card heritage-narrow">
     <div class="role-header">
-      <img src="heritage.jpeg" alt="Heritage Institute of Technology logo" class="role-logo" loading="lazy" decoding="async">
+      <img loading="lazy" decoding="async" src="heritage.jpeg" alt="Heritage Institute of Technology logo" class="role-logo">
       <div>
         <h3 class="role-title">Heritage Institute of Technology, Kolkata</h3>
         <p class="role-meta">
@@ -2338,49 +2354,49 @@
   <div class="edu-scroller" aria-label="Semester scorecards">
     <div class="edu-track">
       <div class="edu-item">
-        <img src="certificate.png" alt="" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="certificate.png" alt="">
         <a href="https://drive.google.com/file/d/15DN0bW9DC8wVH27XjKvmIqY4Kdy9KrUk/view?usp=sharing" target="_blank" rel="noopener">
           Semester 1 scorecard
         </a>
       </div>
       <div class="edu-item">
-        <img src="certificate.png" alt="" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="certificate.png" alt="">
         <a href="https://drive.google.com/file/d/15DN0bW9DC8wVH27XjKvmIqY4Kdy9KrUk/view?usp=sharing" target="_blank" rel="noopener">
           Semester 2 scorecard
         </a>
       </div>
       <div class="edu-item">
-        <img src="certificate.png" alt="" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="certificate.png" alt="">
         <a href="https://drive.google.com/file/d/15FwmvopAq1fOFvvvnetHtfG32Z0wCcx6/view?usp=drive_link" target="_blank" rel="noopener">
           Semester 3 scorecard
         </a>
       </div>
       <div class="edu-item">
-        <img src="certificate.png" alt="" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="certificate.png" alt="">
         <a href="https://drive.google.com/file/d/15MQgDEUwMKB1ULQu37ldKPnv3CjpmBAn/view?usp=drive_link" target="_blank" rel="noopener">
           Semester 4 scorecard
         </a>
       </div>
       <div class="edu-item">
-        <img src="certificate.png" alt="" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="certificate.png" alt="">
         <a href="https://drive.google.com/file/d/15DDeUG798xekJo5z04pJ8cumG2RA4-My/view?usp=drive_link" target="_blank" rel="noopener">
           Semester 5 scorecard
         </a>
       </div>
       <div class="edu-item">
-        <img src="certificate.png" alt="" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="certificate.png" alt="">
         <a href="https://drive.google.com/file/d/15xyfUWH5KFwJGR-XHf6_Vd06xoWHVfKD/view?usp=drive_link" target="_blank" rel="noopener">
           Semester 6 scorecard
         </a>
       </div>
       <div class="edu-item">
-        <img src="certificate.png" alt="" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="certificate.png" alt="">
         <a href="https://drive.google.com/file/d/15A-UlUCsX5px_7kJT3NcCNHX2K43QVoz/view?usp=drive_link" target="_blank" rel="noopener">
           Semester 7 scorecard
         </a>
       </div>
       <div class="edu-item">
-        <img src="certificate.png" alt="" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="certificate.png" alt="">
         <a href="https://drive.google.com/file/d/15u0HDW9pScxB6nUnG3oFhBLBZi03HbAD/view?usp=drive_link" target="_blank" rel="noopener">
           Semester 8 scorecard
         </a>
@@ -2402,7 +2418,7 @@
 
         <!-- Right: map + CTA -->
         <div class="gdrc-column">
-          <iframe title="Map"
+          <iframe
             class="map-iframe"
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
@@ -2423,7 +2439,7 @@
   <!-- SIIB -->
   <div class="role-card triple-card heritage-narrow">
     <div class="role-header">
-      <img src="SIIB.png" alt="SIIB logo" class="role-logo" loading="lazy" decoding="async">
+      <img loading="lazy" decoding="async" src="SIIB.png" alt="SIIB logo" class="role-logo">
       <div>
         <h3 class="role-title">Symbiosis Institute of International Business, Pune, India</h3>
         <p class="role-meta">
@@ -2450,7 +2466,7 @@
 
         <!-- Right: map + CTA -->
         <div class="gdrc-column">
-          <iframe title="Map"
+          <iframe
             class="map-iframe"
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
@@ -2472,7 +2488,7 @@
     <!-- Project: MSCI – Workflow, Collection & Correction Screens -->
     <div class="project-card" id="proj-msci">
       <div class="role-header">
-        <img src="MSCI.png" alt="MSCI logo" class="role-logo" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="MSCI.png" alt="MSCI logo" class="role-logo">
         <div>
           <h3 class="role-title">MSCI – Workflow, Collection &amp; Correction Screens</h3>
           <p class="role-meta">Platform: Figma · Claude Design · Jira · Confluence</p>
@@ -2510,7 +2526,7 @@
     <!-- Project 0: MSCI – AI Impact -->
     <div class="project-card">
       <div class="role-header">
-        <img src="MSCI.png" alt="MSCI logo" class="role-logo" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="MSCI.png" alt="MSCI logo" class="role-logo">
         <div>
           <h3 class="role-title">MSCI – AI First Data Collection: Impact Summary</h3>
           <p class="role-meta">Platform: Claude, Cursor, MCP connectors</p>
@@ -2530,7 +2546,7 @@
 
         <!-- Right: Infographic (click to view full size) -->
         <div class="gdrc-column">
-          <img src="https://somikds3-glitch.github.io/webportfolio/AI-Impact.png" alt="AI impact infographic" class="tall-shot" loading="lazy" decoding="async">
+          <img loading="lazy" decoding="async" src="https://somikds3-glitch.github.io/webportfolio/AI-Impact.png" alt="AI impact infographic" class="tall-shot">
         </div>
       </div>
     </div>
@@ -2538,7 +2554,7 @@
     <!-- Project: MSCI – E&S Programs Extraction Skill Film (made with Claude) -->
     <div class="project-card" id="proj-msci-film">
       <div class="role-header">
-        <img src="MSCI.png" alt="MSCI logo" class="role-logo" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="MSCI.png" alt="MSCI logo" class="role-logo">
         <div>
           <h3 class="role-title">MSCI – E&amp;S Programs Extraction: Skill Film</h3>
           <p class="role-meta">Made with Claude · Narrated explainer · 1:56</p>
@@ -2568,7 +2584,7 @@
     <!-- Project 1: Evalueserve -->
     <div class="project-card" id="proj-evs">
       <div class="role-header">
-        <img src="EVS.png" alt="Evalueserve logo" class="role-logo" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="EVS.png" alt="Evalueserve logo" class="role-logo">
         <div>
           <h3 class="role-title">Evalueserve – Competitor Benchmarking Dashboard</h3>
           <p class="role-meta">Platform: Microsoft Power BI</p>
@@ -2594,8 +2610,8 @@
 
         <!-- Right: Screenshots -->
         <div class="gdrc-column">
-          <img src="EVSProj1.jpg" alt="Competitor Dashboard Screenshot 1" style="width:100%; border-radius:8px; margin-bottom:12px;" loading="lazy" decoding="async">
-          <img src="EVSProj2.jpg" alt="Competitor Dashboard Screenshot 2" style="width:100%; border-radius:8px;" loading="lazy" decoding="async">
+          <img loading="lazy" decoding="async" src="EVSProj1.jpg" alt="Competitor Dashboard Screenshot 1" style="width:100%; border-radius:8px; margin-bottom:12px;">
+          <img loading="lazy" decoding="async" src="EVSProj2.jpg" alt="Competitor Dashboard Screenshot 2" style="width:100%; border-radius:8px;">
         </div>
       </div>
     </div>
@@ -2603,7 +2619,7 @@
     <!-- Project 2: Evalueserve -->
     <div class="project-card">
       <div class="role-header">
-        <img src="EVS.png" alt="Evalueserve logo" class="role-logo" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="EVS.png" alt="Evalueserve logo" class="role-logo">
         <div>
           <h3 class="role-title">Evalueserve – Power Sector Trends Report (Balkan Countries)</h3>
           <p class="role-meta">Platform: Microsoft Word / Excel</p>
@@ -2626,8 +2642,8 @@
 
         <!-- Right: Screenshots -->
         <div class="gdrc-column">
-          <img src="EVSProj3.jpg" alt="Power Sector Report Screenshot 1" style="width:100%; border-radius:8px; margin-bottom:12px;" loading="lazy" decoding="async">
-          <img src="EVSProj4.jpg" alt="Power Sector Report Screenshot 2" style="width:100%; border-radius:8px;" loading="lazy" decoding="async">
+          <img loading="lazy" decoding="async" src="EVSProj3.jpg" alt="Power Sector Report Screenshot 1" style="width:100%; border-radius:8px; margin-bottom:12px;">
+          <img loading="lazy" decoding="async" src="EVSProj4.jpg" alt="Power Sector Report Screenshot 2" style="width:100%; border-radius:8px;">
         </div>
       </div>
     </div>
@@ -2635,7 +2651,7 @@
     <!-- Project 3: Evalueserve -->
 <div class="project-card">
   <div class="role-header">
-    <img src="EVS.png" alt="Evalueserve logo" class="role-logo" loading="lazy" decoding="async">
+    <img loading="lazy" decoding="async" src="EVS.png" alt="Evalueserve logo" class="role-logo">
     <div>
       <h3 class="role-title">Evalueserve – Legislation Tracker Report</h3>
       <p class="role-meta">Platform: Microsoft Word / Excel</p>
@@ -2663,8 +2679,8 @@
 
     <!-- Right: Screenshots -->
     <div class="gdrc-column">
-      <img src="EVSProj5.jpg" alt="Legislation Tracker Screenshot 1" style="width:100%; border-radius:8px; margin-bottom:12px;" loading="lazy" decoding="async">
-      <img src="EVSProj6.jpg" alt="Legislation Tracker Screenshot 2" style="width:100%; border-radius:8px;" loading="lazy" decoding="async">
+      <img loading="lazy" decoding="async" src="EVSProj5.jpg" alt="Legislation Tracker Screenshot 1" style="width:100%; border-radius:8px; margin-bottom:12px;">
+      <img loading="lazy" decoding="async" src="EVSProj6.jpg" alt="Legislation Tracker Screenshot 2" style="width:100%; border-radius:8px;">
     </div>
   </div>
 </div>
@@ -2672,7 +2688,7 @@
 <!-- Project 4: Evalueserve -->
 <div class="project-card hidden">
   <div class="role-header">
-    <img src="EVS.png" alt="Evalueserve logo" class="role-logo" loading="lazy" decoding="async">
+    <img loading="lazy" decoding="async" src="EVS.png" alt="Evalueserve logo" class="role-logo">
     <div>
       <h3 class="role-title">Evalueserve – Web Scrapping / Automation Tasks</h3>
       <p class="role-meta">Platform: Microsoft Power Automate</p>
@@ -2693,8 +2709,8 @@
 
     <!-- Right: Screenshots -->
     <div class="gdrc-column">
-      <img src="EVSProj7.jpg" alt="Web Scrapping Flow Screenshot 1" style="width:100%; border-radius:8px; margin-bottom:12px;" loading="lazy" decoding="async">
-      <img src="EVSProj8.jpg" alt="Web Scrapping Flow Screenshot 2" style="width:100%; border-radius:8px;" loading="lazy" decoding="async">
+      <img loading="lazy" decoding="async" src="EVSProj7.jpg" alt="Web Scrapping Flow Screenshot 1" style="width:100%; border-radius:8px; margin-bottom:12px;">
+      <img loading="lazy" decoding="async" src="EVSProj8.jpg" alt="Web Scrapping Flow Screenshot 2" style="width:100%; border-radius:8px;">
     </div>
   </div>
 </div>
@@ -2702,7 +2718,7 @@
 <!-- Project 5: Evalueserve -->
 <div class="project-card hidden">
   <div class="role-header">
-    <img src="EVS.png" alt="Evalueserve logo" class="role-logo" loading="lazy" decoding="async">
+    <img loading="lazy" decoding="async" src="EVS.png" alt="Evalueserve logo" class="role-logo">
     <div>
       <h3 class="role-title">Evalueserve – Customer Financials Dashboard</h3>
       <p class="role-meta">Platform: Microsoft Excel</p>
@@ -2729,8 +2745,8 @@
 
     <!-- Right: Screenshots -->
     <div class="gdrc-column">
-      <img src="EVSProj9.jpg" alt="Customer Financials Dashboard Screenshot 1" style="width:100%; border-radius:8px; margin-bottom:12px;" loading="lazy" decoding="async">
-      <img src="EVSProj10.jpg" alt="Customer Financials Dashboard Screenshot 2" style="width:100%; border-radius:8px;" loading="lazy" decoding="async">
+      <img loading="lazy" decoding="async" src="EVSProj9.jpg" alt="Customer Financials Dashboard Screenshot 1" style="width:100%; border-radius:8px; margin-bottom:12px;">
+      <img loading="lazy" decoding="async" src="EVSProj10.jpg" alt="Customer Financials Dashboard Screenshot 2" style="width:100%; border-radius:8px;">
     </div>
   </div>
 </div>
@@ -2748,8 +2764,8 @@
 <section id="rewards">
   <h2>Rewards / Accolades</h2>
   <div style="text-align:center; margin-top:20px;">
-    <img src="EVSReward.jpg" alt="Rewards and Accolades" 
-         style="max-width:800px; width:100%; border-radius:12px; box-shadow:0 6px 20px rgba(0,0,0,0.15);" loading="lazy" decoding="async">
+    <img loading="lazy" decoding="async" src="EVSReward.jpg" alt="Rewards and Accolades" 
+         style="max-width:800px; width:100%; border-radius:12px; box-shadow:0 6px 20px rgba(0,0,0,0.15);">
   </div>
 </section>
 
@@ -2766,7 +2782,7 @@
     <!-- Cert 1 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="KPMG.png" alt="KPMG logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="KPMG.png" alt="KPMG logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">GRI G4 Training by KPMG</h4>
           <p class="testimonial-role">8th November 2017</p>
@@ -2778,7 +2794,7 @@
     <!-- Cert 2 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="tuv.jpeg" alt="TÜV logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="tuv.jpeg" alt="TÜV logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">ISO 14001:2015 Environmental Management System (EnMS)</h4>
           <p class="testimonial-role">3rd November 2017</p>
@@ -2790,7 +2806,7 @@
     <!-- Cert 3 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="tuv.jpeg" alt="TÜV logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="tuv.jpeg" alt="TÜV logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">ISO 50001:2011 Energy Management System (EMS)</h4>
           <p class="testimonial-role">3rd November 2017</p>
@@ -2802,7 +2818,7 @@
     <!-- Cert 4 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="KPMG.png" alt="KPMG logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="KPMG.png" alt="KPMG logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Lean Six Sigma Certification</h4>
           <p class="testimonial-role">7th September 2017</p>
@@ -2814,7 +2830,7 @@
     <!-- Cert 5 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="nism.jpeg" alt="NISM logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="nism.jpeg" alt="NISM logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">NISM Series V A, Mutual Fund Distributors License Certificate</h4>
           <p class="testimonial-role">24th April 2018</p>
@@ -2826,7 +2842,7 @@
     <!-- Cert 6 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="marketplace.png" alt="Marketplace logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="marketplace.png" alt="Marketplace logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Strategic Corporate Management, Marketplace Simulation</h4>
           <p class="testimonial-role">9th December 2017</p>
@@ -2838,7 +2854,7 @@
     <!-- Cert 7 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="udemy.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="udemy.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Advanced Training in Tableau</h4>
           <p class="testimonial-role">29th August 2020</p>
@@ -2850,7 +2866,7 @@
     <!-- Cert 8 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">AI Show: The Basics of Prompt Engineering with Azure OpenAI Service</h4>
           <p class="testimonial-role">August 2025</p>
@@ -2862,7 +2878,7 @@
         <!-- Cert 9 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Advanced Prompt Engineering Techniques</h4>
           <p class="testimonial-role">August 2025</p>
@@ -2874,7 +2890,7 @@
     <!-- Cert 10 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Amplify Your Critical Thinking with Generative AI</h4>
           <p class="testimonial-role">August 2025</p>
@@ -2886,7 +2902,7 @@
     <!-- Cert 11 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Becoming More Coachable</h4>
           <p class="testimonial-role">August 2025</p>
@@ -2898,7 +2914,7 @@
     <!-- Cert 12 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Excel and ChatGPT: Data Analysis Power Tips</h4>
           <p class="testimonial-role">August 2025</p>
@@ -2910,7 +2926,7 @@
     <!-- Cert 13 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Hands-On AI: Introduction to Retrieval-Augmented Generation (RAG)</h4>
           <p class="testimonial-role">August 2025</p>
@@ -2922,7 +2938,7 @@
     <!-- Cert 14 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">How to Collaborate with Your Colleagues to Build Psychological Safety Together</h4>
           <p class="testimonial-role">August 2025</p>
@@ -2934,7 +2950,7 @@
     <!-- Cert 15 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Mitigating Prompt Injection and Prompt Hacking</h4>
           <p class="testimonial-role">August 2025</p>
@@ -2946,7 +2962,7 @@
     <!-- Cert 16 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Multimodal Prompting with Google's Project Gemini</h4>
           <p class="testimonial-role">August 2025</p>
@@ -2958,7 +2974,7 @@
     <!-- Cert 17 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Nano Tips for Using ChatGPT for Business with Rachel Woods</h4>
           <p class="testimonial-role">August 2025</p>
@@ -2970,7 +2986,7 @@
     <!-- Cert 18 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Nano Tips to Thrive in Uncertainty and Embrace Change with Shadé Zahrai</h4>
           <p class="testimonial-role">August 2025</p>
@@ -2982,7 +2998,7 @@
     <!-- Cert 19 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Prompting ChatGPT with Multimodal Techniques</h4>
           <p class="testimonial-role">August 2025</p>
@@ -2994,7 +3010,7 @@
     <!-- Cert 20 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">The Unspoken Rules of High Performers and High Potentials</h4>
           <p class="testimonial-role">August 2025</p>
@@ -3006,7 +3022,7 @@
     <!-- Cert 21 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Introduction to Prompt Engineering for Generative AI</h4>
           <p class="testimonial-role">July 2025</p>
@@ -3018,7 +3034,7 @@
     <!-- Cert 22 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="linkedin.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Communication within Teams</h4>
           <p class="testimonial-role">October 2025</p>
@@ -3030,7 +3046,7 @@
     <!-- Cert 23 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="AIFluency.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="AIFluency.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">AI Fluency: Framework & Foundations</h4>
           <p class="testimonial-role">May 2026</p>
@@ -3042,7 +3058,7 @@
     <!-- Cert 24 -->
     <div class="frost-card testimonial hidden">
       <div class="testimonial-header">
-        <img src="CertiImage.png" alt="Udemy logo" class="testimonial-img" width="64" height="64" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="CertiImage.png" alt="Udemy logo" class="testimonial-img" width="64" height="64">
         <div>
           <h4 class="testimonial-name">Certificate of Completion – DATA for Excellence</h4>
           <p class="testimonial-role">December 2025</p>
@@ -3062,14 +3078,14 @@
     <!-- Testimonial 1 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="IMG_5970.jpeg" alt="Ambuj Rao" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="IMG_5970.jpeg" alt="Ambuj Rao" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Ambuj Rao</h4>
           <p class="testimonial-role">Business Researcher / Analytical Thinking Specialist</p>
           <p class="testimonial-ref">Reference: worked with Somik on different teams</p>
           <a href="https://www.linkedin.com/in/ambujrao?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3086,14 +3102,14 @@
     <!-- Testimonial 2 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="smahi.jpg" alt="Smahi Pareek" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="smahi.jpg" alt="Smahi Pareek" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Smahi Pareek</h4>
           <p class="testimonial-role">Data and BI Specialist</p>
           <p class="testimonial-ref">Reference: worked with Somik, in different teams</p>
           <a href="https://www.linkedin.com/in/smahi-pareek-9abb74156?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3110,14 +3126,14 @@
     <!-- Testimonial 3 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="rebecca.jpg" alt="Rebecca Panks" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="rebecca.jpg" alt="Rebecca Panks" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Rebecca Panks</h4>
           <p class="testimonial-role">Content Specialist</p>
           <p class="testimonial-ref">Reference: worked with Somik on the same team</p>
           <a href="https://www.linkedin.com/in/rebecca-panks-62223076?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3132,14 +3148,14 @@
     <!-- Testimonial 4 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="atharva.jpg" alt="Atharva Karkhanis" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="atharva.jpg" alt="Atharva Karkhanis" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Atharva Karkhanis</h4>
           <p class="testimonial-role">Communication/External Engagement Specialist</p>
           <p class="testimonial-ref">Reference: Atharva and Somik studied together</p>
           <a href="https://www.linkedin.com/in/atharva-karkhanis-955627187?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3153,14 +3169,14 @@
     <!-- Testimonial 5 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="anoop.jpg" alt="Atharva Karkhanis" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="anoop.jpg" alt="Atharva Karkhanis" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Anoop Vinaykumar Kulkarni</h4>
           <p class="testimonial-role">Business Analytics and IT professional</p>
           <p class="testimonial-ref">Reference: Anoop worked with Somik but they were at different companies</p>
           <a href="https://www.linkedin.com/in/anoop-kulkarni-955130120?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3174,14 +3190,14 @@
     <!-- Testimonial 6 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="aish.jpg" alt="Aishwarya Sharma" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="aish.jpg" alt="Aishwarya Sharma" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Aishwarya Sharma</h4>
           <p class="testimonial-role">Senior Knowledge Analyst</p>
           <p class="testimonial-ref">Reference: Aishwarya worked with Somik on the same team</p>
           <a href="https://www.linkedin.com/in/aishwarya-sharma-95133874?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3194,14 +3210,14 @@
     <!-- Testimonial 7 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="rhijhul.jpg" alt="Rhijhul Sikka" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="rhijhul.jpg" alt="Rhijhul Sikka" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Rhijhul Sikka</h4>
           <p class="testimonial-role">Business Intelligence and Strategy Developer</p>
           <p class="testimonial-ref">Reference: Rhijhul managed Somik directly</p>
           <a href="https://www.linkedin.com/in/rhijhul-sikka-a7b3295a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3215,14 +3231,14 @@
     <!-- Testimonial 8 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="sakshi.jpg" alt="Sakshi Jaiswal" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="sakshi.jpg" alt="Sakshi Jaiswal" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Sakshi Jaiswal</h4>
           <p class="testimonial-role">HR/QA Specialist</p>
           <p class="testimonial-ref">Reference: Sakshi worked with Somik but on different teams</p>
           <a href="https://www.linkedin.com/in/sakshijaiswal02?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3237,14 +3253,14 @@
     <!-- Testimonial 9 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="mathan.jpg" alt="Manthan Sutaria" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="mathan.jpg" alt="Manthan Sutaria" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Manthan Sutaria</h4>
           <p class="testimonial-role">Digital Marketing and Strategist</p>
           <p class="testimonial-ref">Reference: Manthan and Somik studied together</p>
           <a href="https://www.linkedin.com/in/manthansutaria?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3259,14 +3275,14 @@
     <!-- Testimonial 10 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="utsha.jpg" alt="Utsha Ghosh Haldar" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="utsha.jpg" alt="Utsha Ghosh Haldar" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Utsha Ghosh Haldar</h4>
           <p class="testimonial-role">Senior Analyst- Electricity and Utilities</p>
           <p class="testimonial-ref">Reference: Utsha worked with Somik on the same team</p>
           <a href="https://www.linkedin.com/in/utsha-ghosh-97a53190?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3280,14 +3296,14 @@
     <!-- Testimonial 11 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="arun.jpg" alt="Arun Srinivas" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="arun.jpg" alt="Arun Srinivas" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Arun Srinivas</h4>
           <p class="testimonial-role">Advisory, Corporate and Professional Services</p>
           <p class="testimonial-ref">Reference: Arun worked with Somik on the same team</p>
           <a href="https://www.linkedin.com/in/arun-srinivas-09502aab?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3301,14 +3317,14 @@
     <!-- Testimonial 12 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="IMG_1596.jpeg" alt="Aayush Jain" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="IMG_1596.jpeg" alt="Aayush Jain" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Aayush Jain</h4>
           <p class="testimonial-role">Advisory, Corporate and Professional Services</p>
           <p class="testimonial-ref">Reference: Ayush worked with Somik on different teams</p>
           <a href="https://www.linkedin.com/in/aayush-jain-954aa49b?utm_source=share_via&utm_content=profile&utm_medium=member_ios" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3322,14 +3338,14 @@
     <!-- Testimonial 13 -->
     <div class="frost-card testimonial">
       <div class="testimonial-header">
-        <img src="kunal.jpg" alt="Kunal Dua" class="testimonial-img" loading="lazy" decoding="async">
+        <img loading="lazy" decoding="async" src="kunal.jpg" alt="Kunal Dua" class="testimonial-img">
         <div>
           <h4 class="testimonial-name">Kunal Dua</h4>
           <p class="testimonial-role">Strategic Research Consultant</p>
           <p class="testimonial-ref">Reference: Kunal worked with Somik, but on different teams</p>
           <a href="https://www.linkedin.com/in/kunal-dua-a456b395?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" 
              target="_blank" rel="noopener">
-            <img src="linkedin.png" alt="LinkedIn" class="linkedin-icon" loading="lazy" decoding="async">
+            <img loading="lazy" decoding="async" src="linkedin.png" alt="LinkedIn" class="linkedin-icon">
           </a>
         </div>
       </div>
@@ -3357,7 +3373,7 @@
   <div class="modal" id="career-modal" role="dialog" aria-modal="true" aria-label="Career detail">
     <div class="modal-card">
       <button class="modal-close" aria-label="Close">✕</button>
-      <img class="modal-img" alt="Logo" hidden loading="lazy" decoding="async">
+      <img loading="lazy" decoding="async" class="modal-img" alt="Logo">
       <div>
         <div class="modal-tabs" role="tablist"></div>
         <h3 class="modal-title">Title</h3>
@@ -3366,102 +3382,401 @@
     </div>
   </div>
 
+  <script>
+    /* ----------------------
+       1) Hero: one-time cloud reveal
+    ---------------------- */
+    document.addEventListener('DOMContentLoaded', () => {
+      const hero = document.querySelector('.hero-content');
+      if (hero) setTimeout(() => hero.classList.add('visible'), 80);
+    });
+
+    
+    </script>
+
+    <!-- ✅ Unified JavaScript block -->
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const sections = document.querySelectorAll("section");
+      const navLinks = document.querySelectorAll("nav a");
+
+      // Keep CSS --nav-h equal to the actual nav height
+      const navEl = document.querySelector('nav');
+      const setNavH = () => document.documentElement.style.setProperty('--nav-h', ((navEl && navEl.offsetHeight) || 64) + 'px');
+      setNavH(); window.addEventListener('resize', setNavH); window.addEventListener('load', setNavH);
+
+  
+      // ----------------------
+      // Modal elements
+      // ----------------------
+      const modal = document.getElementById('career-modal');
+      const mTitle = modal.querySelector('.modal-title');
+      const mSub   = modal.querySelector('.modal-sub');
+      const mImg   = modal.querySelector('.modal-img');
+      const mTabs  = modal.querySelector('.modal-tabs');
+      const mClose = modal.querySelector('.modal-close');
+  
+      function renderEntry(entry) {
+        mTitle.textContent = entry.title || '';
+        mSub.innerHTML = `<span class="modal-year">${entry.year || ''}</span> — ${entry.subtitle || ''}`;
+        mImg.src = entry.img || '';
+        mImg.alt = entry.alt || entry.title || 'Logo';
+      }
+  
+      function openModal(payload) {
+        const items = Array.isArray(payload) ? payload : [payload];
+        mTabs.innerHTML = '';
+  
+        if (items.length > 1) {
+          items.forEach((it, idx) => {
+            const tab = document.createElement('button');
+            tab.className = 'modal-tab';
+            tab.type = 'button';
+            tab.role = 'tab';
+            tab.setAttribute('aria-selected', idx === 0 ? 'true' : 'false');
+            tab.textContent = it.tab ? it.tab : (it.title ? it.title : `Item ${idx + 1}`);
+            tab.addEventListener('click', () => {
+              mTabs.querySelectorAll('.modal-tab').forEach(t => t.setAttribute('aria-selected','false'));
+              tab.setAttribute('aria-selected','true');
+              renderEntry(items[idx]);
+            });
+            mTabs.appendChild(tab);
+          });
+        }
+  
+        renderEntry(items[0]);
+        modal.classList.add('show');
+      }
+  
+      function closeModal() { modal.classList.remove('show'); }
+      mClose.addEventListener('click', closeModal);
+      modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  
+      // ----------------------
+      // Timeline setup
+      // ----------------------
+      function initTimeline() { if(window.__tlInit){const a=document.querySelector(".timeline .year.active"); return;} window.__tlInit=true;
+        const line   = document.querySelector('.timeline');
+        const cursor = document.querySelector('.cursor');
+        const years  = Array.from(document.querySelectorAll('.timeline .year'));
+  
+        if (!line || !cursor || !years.length) return;
+  
+        function moveCursorTo(el) {
+          const rect = el.getBoundingClientRect();
+          const parentRect = line.getBoundingClientRect();
+          const left = rect.left - parentRect.left + line.scrollLeft;
+          cursor.style.left = `${left + 6}px`;
+          cursor.style.width = `${rect.width - 12}px`;
+          el.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
+  
+        function setActive(el) {
+          years.forEach(y => y.classList.remove('active'));
+          el.classList.add('active');
+          moveCursorTo(el);
+        }
+  
+        // Initial active
+        const firstActive = years.find(y => !y.disabled && !y.classList.contains('disabled'));
+        if (firstActive) setTimeout(() => setActive(firstActive), 100);
+  
+        // Button clicks
+        years.forEach(btn => {
+          btn.addEventListener('click', () => {
+            if (btn.disabled || btn.classList.contains('disabled')) return;
+            setActive(btn);
+  
+            const raw = btn.dataset.payload;
+            if (!raw) return;
+            let payload;
+            try { payload = JSON.parse(raw); } catch { payload = null; }
+            if (payload) openModal(payload);
+          });
+        });
+  
+        // Resize handling
+        window.addEventListener('resize', () => {
+          const active = document.querySelector('.timeline .year.active');
+          if (active) moveCursorTo(active);
+        });
+      }
+  
+      // ----------------------
+      // Section switching
+      // ----------------------
+      function showSection(id) {
+        sections.forEach(sec => {
+          sec.style.display = (sec.id === id) ? "block" : "none";
+        });
+  
+        if (id === "career") {
+          initTimeline();
+        }
+      }
+  
+      // Default show home
+      showSection("home");
+  
+      navLinks.forEach(link => {
+        link.addEventListener("click", e => {
+          e.preventDefault();
+          const id = link.getAttribute("href").substring(1);
+          showSection(id);
+        });
+        // Make any in-page anchor (e.g., href="#projects") switch sections
+        if(!window.__anchorBound){window.__anchorBound=true;document.body.addEventListener("click", (e) => {
+          const a = e.target.closest('a[href^="#"]');
+          if (!a) return;
+        
+          const id = a.getAttribute("href").slice(1);
+          const target = document.getElementById(id);
+          if (!target) return; // not an in-page anchor
+
+          // The section that holds the target (the target itself if it is a section)
+          const sec = target.tagName === "SECTION" ? target : target.closest("section");
+          if (!sec) return;
+
+          e.preventDefault();
+          showSection(sec.id);
+
+          if (target === sec) {
+            sec.scrollTo({ top: 0, behavior: "smooth" });
+          } else {
+            // e.g. "#proj-evs": scroll the Projects section to that company's first project
+            if (target.classList.contains("hidden")) target.classList.remove("hidden");
+            requestAnimationFrame(() => {
+              const top = target.getBoundingClientRect().top - sec.getBoundingClientRect().top + sec.scrollTop - 16;
+              sec.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+            });
+          }
+        });}
+
+      });
+    });
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const testimonials = document.querySelectorAll("#testimonial-list .testimonial");
+      const loadMoreBtn = document.getElementById("loadMoreBtn");
+    
+      let visibleCount = 3; // how many testimonials are shown at first
+      const increment = 3;  // how many to show each click
+    
+      // hide testimonials beyond visibleCount
+      testimonials.forEach((t, i) => {
+        if (i >= visibleCount) t.classList.add("hidden");
+      });
+    
+      loadMoreBtn.addEventListener("click", () => {
+        const hiddenTestimonials = document.querySelectorAll("#testimonial-list .testimonial.hidden");
+        for (let i = 0; i < increment && i < hiddenTestimonials.length; i++) {
+          hiddenTestimonials[i].classList.remove("hidden");
+        }
+    
+        // hide button if no more testimonials
+        if (document.querySelectorAll("#testimonial-list .testimonial.hidden").length === 0) {
+          loadMoreBtn.style.display = "none";
+        }
+      });
+    });
+
+    </script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.edu-scroller-wrap').forEach(wrap => {
+    const scroller = wrap.querySelector('.edu-scroller');
+    const prev = wrap.querySelector('.prev');
+    const next = wrap.querySelector('.next');
+    function step(){ return Math.max(240, Math.round(scroller.clientWidth * 0.8)); }
+
+prev.addEventListener('click', () => scroller.scrollBy({ left: -step(), behavior: 'smooth' }));
+next.addEventListener('click', () => scroller.scrollBy({ left:  step(),  behavior: 'smooth' }));
+
+  });
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const list = document.getElementById("cert-list");
+  const btn  = document.getElementById("loadMoreCerts");
+  if (!list || !btn) return;
+
+  // Always start with only 3 visible
+  const cards = Array.from(list.querySelectorAll(".testimonial"));
+  cards.forEach((el, i) => {
+    if (i >= 3) el.classList.add("hidden");
+  });
+
+  // Show or hide button based on how many cards exist
+  btn.style.display = (cards.length > 3) ? "inline-block" : "none";
+
+  btn.addEventListener("click", (e) => {
+    e.preventDefault();               // just in case
+    const hiddenNow = Array.from(list.querySelectorAll(".testimonial.hidden")).slice(0, 3);
+    hiddenNow.forEach(el => el.classList.remove("hidden"));
+
+    // Hide button if nothing left to show
+    if (!list.querySelector(".testimonial.hidden")) {
+      btn.style.display = "none";
+    }
+  });
+});
+</script>
+
+      <script>
+document.addEventListener("DOMContentLoaded", () => {
+  const projects = document.querySelectorAll("#projects-list .project-card");
+  const btn = document.getElementById("loadMoreProjects");
+  let visible = 5; // 3 MSCI cards + the 2 Evalueserve cards that were visible before
+  const step = 2;
+
+  projects.forEach((p, i) => {
+    if (i >= visible) p.classList.add("hidden");
+  });
+
+  btn.addEventListener("click", () => {
+    const hidden = document.querySelectorAll("#projects-list .project-card.hidden");
+    for (let i = 0; i < step && i < hidden.length; i++) {
+      hidden[i].classList.remove("hidden");
+    }
+    if (document.querySelectorAll("#projects-list .project-card.hidden").length === 0) {
+      btn.style.display = "none";
+    }
+  });
+
+  if (projects.length <= visible) {
+    btn.style.display = "none";
+  }
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const imgs = document.querySelectorAll("#projects .gdrc-column img");
+  const lightbox = document.getElementById("imageLightbox");
+  const lightboxImg = lightbox.querySelector("img");
+
+  imgs.forEach(img => {
+    img.addEventListener("click", () => {
+      lightboxImg.src = img.src;
+      lightbox.classList.toggle("tall", img.classList.contains("tall-shot"));
+      lightbox.classList.add("active");
+    });
+  });
+
+  // Close when clicking overlay or pressing ESC
+  lightbox.addEventListener("click", () => {
+    lightbox.classList.remove("active");
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") lightbox.classList.remove("active");
+  });
+});
+</script>
+
+      
 <!-- Image Lightbox -->
 <div class="image-lightbox" id="imageLightbox">
-  <img alt="Expanded Project Screenshot" hidden loading="lazy" decoding="async">
+  <img loading="lazy" decoding="async" alt="Expanded Project Screenshot">
 </div>
 
 
-    <footer class="site-footer">Somik Das · Data Operations, BI &amp; Analytics · <a href="#home">Back to top ↑</a></footer>
-  <script>
-  (function(){
-    "use strict";
-    var $=function(s,c){return (c||document).querySelector(s);};
-    var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
-
-    /* Career timeline + modal (listeners bound once) */
-    var modal=$('#career-modal');
-    if(modal){
-      var mTitle=$('.modal-title',modal),mSub=$('.modal-sub',modal),mImg=$('.modal-img',modal),
-          mTabs=$('.modal-tabs',modal),mClose=$('.modal-close',modal),lastFocus=null;
-      function render(e){
-        mTitle.textContent=e.title||'';
-        mSub.textContent='';
-        var y=document.createElement('span');y.className='modal-year';y.textContent=e.year||'';
-        mSub.appendChild(y);mSub.appendChild(document.createTextNode(' \u2014 '+(e.subtitle||'')));
-        if(e.img){mImg.src=e.img;mImg.alt=e.alt||e.title||'Logo';mImg.hidden=false;}else{mImg.hidden=true;mImg.removeAttribute('src');}
-      }
-      function open(payload){
-        var items=Array.isArray(payload)?payload:[payload];mTabs.innerHTML='';
-        if(items.length>1){items.forEach(function(it,i){
-          var t=document.createElement('button');t.className='modal-tab';t.type='button';t.setAttribute('role','tab');
-          t.setAttribute('aria-selected',i===0?'true':'false');t.textContent=it.tab||it.title||('Item '+(i+1));
-          t.addEventListener('click',function(){$$('.modal-tab',mTabs).forEach(function(x){x.setAttribute('aria-selected','false');});
-            t.setAttribute('aria-selected','true');render(it);});
-          mTabs.appendChild(t);});}
-        render(items[0]);lastFocus=document.activeElement;modal.classList.add('show');mClose.focus();
-      }
-      function close(){modal.classList.remove('show');if(lastFocus&&lastFocus.focus)lastFocus.focus();}
-      mClose.addEventListener('click',close);
-      modal.addEventListener('click',function(e){if(e.target===modal)close();});
-      document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show'))close();});
-
-      var line=$('.timeline'),cursor=$('.cursor'),years=$$('.timeline .year');
-      function activate(el,scroll){
-        years.forEach(function(y){y.classList.remove('active');});el.classList.add('active');
-        if(line&&cursor){cursor.style.left=(el.offsetLeft+6)+'px';cursor.style.width=Math.max(0,el.offsetWidth-12)+'px';}
-        if(scroll&&line)line.scrollTo({left:el.offsetLeft-line.clientWidth/2+el.offsetWidth/2,behavior:'smooth'});
-      }
-      years.forEach(function(btn){btn.addEventListener('click',function(){
-        if(btn.disabled)return;activate(btn,true);
-        if(!btn.dataset.payload)return;
-        try{open(JSON.parse(btn.dataset.payload));}catch(e){}
-      });});
-      var first=years.filter(function(y){return !y.disabled;})[0];
-      if(first)activate(first,false);
-    }
-
-    /* Load-more: testimonials / certifications / projects (one handler each) */
-    function loadMore(listSel,itemSel,btnId,initial,step){
-      var items=$$(itemSel),btn=document.getElementById(btnId);
-      if(!items.length||!btn){if(btn)btn.style.display='none';return;}
-      items.forEach(function(el,i){el.classList.toggle('hidden',i>=initial);});
-      function sync(){btn.style.display=items.some(function(el){return el.classList.contains('hidden');})?'':'none';}
-      btn.addEventListener('click',function(){
-        items.filter(function(el){return el.classList.contains('hidden');}).slice(0,step)
-             .forEach(function(el){el.classList.remove('hidden');});sync();
-      });
-      sync();
-    }
-    loadMore('#testimonial-list','#testimonial-list .testimonial','loadMoreBtn',3,3);
-    loadMore('#cert-list','#cert-list .testimonial','loadMoreCerts',3,3);
-    loadMore('#projects-list','#projects-list .project-card','loadMoreProjects',5,2);
-
-    /* Education scrollers (null-safe) */
-    $$('.edu-scroller-wrap').forEach(function(wrap){
-      var sc=$('.edu-scroller',wrap),prev=$('.prev',wrap),next=$('.next',wrap);
-      if(!sc)return;
-      function step(){return Math.max(240,Math.round(sc.clientWidth*0.8));}
-      if(prev)prev.addEventListener('click',function(){sc.scrollBy({left:-step(),behavior:'smooth'});});
-      if(next)next.addEventListener('click',function(){sc.scrollBy({left:step(),behavior:'smooth'});});
-    });
-
-    /* Project image lightbox */
-    var lb=document.getElementById('imageLightbox');
-    if(lb){
-      var lbImg=$('img',lb);
-      $$('#projects .gdrc-column img').forEach(function(img){
-        img.style.cursor='zoom-in';
-        img.addEventListener('click',function(){
-          lbImg.src=img.currentSrc||img.src;lbImg.alt=img.alt||'Expanded Project Screenshot';lbImg.hidden=false;
-          lb.classList.toggle('tall',img.classList.contains('tall-shot'));lb.classList.add('active');
-        });
-      });
-      function closeLb(){lb.classList.remove('active');}
-      lb.addEventListener('click',closeLb);
-      document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb();});
-    }
-  })();
-  </script>
+  
+<div id="progress" aria-hidden="true"></div>
+<button id="finderBtn" type="button" aria-haspopup="dialog">⌕ Find anything <span style="opacity:.65;font-weight:650">⌘K</span></button>
+<div id="keyHint">← → travel sections · ⌘K find</div>
+<div id="finder" role="dialog" aria-modal="true" aria-label="Find anything in this portfolio">
+  <div class="finder-box">
+    <input id="finderInput" type="search" placeholder="Try “ESG”, “Power BI”, “MSCI”, “certificate”…" autocomplete="off">
+    <div class="finder-results" id="finderResults"></div>
+  </div>
+</div>
+<script>
+(function(){
+ 
+const hb=document.querySelector('.hero-buttons');
+if(hb){const c=document.createElement('div');c.className='hero-chips';c.innerHTML='<span><b>13</b> ESG datapoints automated</span><span><b>6</b> AI connectors in ops</span><span><b>3</b> platform screens designed</span><span><b>463-row</b> ground truth</span>';hb.after(c);}
+const eyebrows={career:'The journey',education:'The foundation',projects:'The work',rewards:'The recognition',certifications:'The credentials',comments:'The word on the street'};
+Object.entries(eyebrows).forEach(([id,t])=>{const h=document.querySelector('#'+id+' h2');if(h){const e=document.createElement('div');e.className='eyebrow';e.textContent=t;h.before(e);}});
+const secs=[...document.querySelectorAll('section')];
+ const links=[...document.querySelectorAll('nav a')];
+ let current='home';
+ function activate(id,focus){
+   const sec=document.getElementById(id); if(!sec) return;
+   current=id;
+   secs.forEach(x=>x.style.display=x.id===id?'block':'none');
+   links.forEach(a=>{const on=a.getAttribute('href')==='#'+id;a.classList.toggle('active',on);if(on)a.scrollIntoView({inline:'center',block:'nearest'});});
+   sec.classList.remove('enter'); void sec.offsetWidth; sec.classList.add('enter');
+   if(location.hash!=='#'+id) history.replaceState(null,'','#'+id);
+   updateProgress(sec);
+   if(id==='career'&&window.__tlInit===undefined){/* original init runs via its own handler */}
+ }
+ // intercept nav in capture phase to add active/enter/hash (original handler also runs, harmless)
+ links.forEach(a=>a.addEventListener('click',()=>activate(a.getAttribute('href').slice(1))));
+ // deep link
+ const start=(location.hash||'').slice(1);
+ if(start&&document.getElementById(start)&&document.getElementById(start).tagName==='SECTION'){
+   setTimeout(()=>{const a=links.find(x=>x.getAttribute('href')==='#'+start); if(a)a.click(); activate(start);},60);
+ } else setTimeout(()=>activate('home'),60);
+ // keyboard travel
+ document.addEventListener('keydown',e=>{
+   if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openFinder();return;}
+   if(e.key==='Escape')closeFinder();
+   if(/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;
+   const ids=secs.map(x=>x.id);let i=ids.indexOf(current);
+   if(e.key==='ArrowRight'&&i<ids.length-1){links[i+1].click();}
+   if(e.key==='ArrowLeft'&&i>0){links[i-1].click();}
+ });
+ // progress within active section
+ const bar=document.getElementById('progress');
+ function updateProgress(sec){
+   const max=sec.scrollHeight-sec.clientHeight;
+   bar.style.width=(max>0?Math.min(100,sec.scrollTop/max*100):0)+'%';
+ }
+ secs.forEach(sec=>sec.addEventListener('scroll',()=>{if(sec.id===current)updateProgress(sec);},{passive:true}));
+ // count-up impact numbers when career opens
+ let counted=false;
+ function countUp(){
+   if(counted)return;counted=true;
+   document.querySelectorAll('.impact b').forEach(el=>{
+     const target=parseFloat(el.textContent);if(isNaN(target))return;
+     const t0=performance.now();
+     (function tick(t){const p=Math.min(1,(t-t0)/900);el.textContent=Math.round(target*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick);})(t0);
+   });
+ }
+ links.forEach(a=>a.addEventListener('click',()=>{if(a.getAttribute('href')==='#career')setTimeout(countUp,250);}));
+ // finder index: headings, cards, testimonials
+ const finder=document.getElementById('finder'),input=document.getElementById('finderInput'),results=document.getElementById('finderResults');
+ const index=[];
+ secs.forEach(sec=>{
+   const label=(links.find(a=>a.getAttribute('href')==='#'+sec.id)||{}).textContent||sec.id;
+   sec.querySelectorAll('.role-card,.project-card,.testimonial,.edu-item,h2').forEach(el=>{
+     const title=(el.querySelector('.role-title,.testimonial-name,h3,h2')||el).textContent.trim().replace(/\s+/g,' ').slice(0,90);
+     const text=el.textContent.trim().replace(/\s+/g,' ');
+     if(title)index.push({sec:sec.id,label,title,text:text.toLowerCase(),el});
+   });
+ });
+ function render(q){
+   q=q.trim().toLowerCase();
+   const hits=(q?index.filter(x=>x.text.includes(q)||x.title.toLowerCase().includes(q)):index.slice(0,8)).slice(0,12);
+   results.innerHTML=hits.length?hits.map((h,i)=>`<button type="button" data-i="${index.indexOf(h)}" class="${i===0?'sel':''}"><span>${h.label}</span><b>${h.title.replace(/</g,'&lt;')}</b></button>`).join(''):'<div class="finder-empty">Nothing found — try “AI”, “ESG” or “Power BI”.</div>';
+   results.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>go(index[+b.dataset.i])));
+ }
+ function go(h){
+   closeFinder();
+   const a=links.find(x=>x.getAttribute('href')==='#'+h.sec); if(a)a.click(); activate(h.sec);
+   if(h.el.classList.contains('hidden'))h.el.classList.remove('hidden');
+   setTimeout(()=>{h.el.scrollIntoView({behavior:'smooth',block:'center'});h.el.classList.add('highlight-flash');setTimeout(()=>h.el.classList.remove('highlight-flash'),1600);},120);
+ }
+ function openFinder(){finder.classList.add('open');render('');setTimeout(()=>input.focus(),30);}
+ function closeFinder(){finder.classList.remove('open');}
+ document.getElementById('finderBtn').addEventListener('click',openFinder);
+ finder.addEventListener('click',e=>{if(e.target===finder)closeFinder();});
+ input.addEventListener('input',()=>render(input.value));
+ input.addEventListener('keydown',e=>{if(e.key==='Enter'){const b=results.querySelector('button');if(b)b.click();}});
+})();
+</script>
 </body>
 </html>
