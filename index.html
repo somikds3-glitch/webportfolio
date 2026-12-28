@@ -1172,6 +1172,31 @@
 }
 
 
+
+/* Personal Projects subsection (inside Projects, after professional work) */
+#projects .personal-projects { margin-top: 44px; }
+#projects .personal-projects > h3 {
+  text-align: center !important;
+  font-size: 1.6rem;
+  margin: 0 0 6px;
+}
+#projects .personal-projects .project-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  margin: 20px auto;
+  max-width: 1100px;
+  padding: 20px;
+  text-align: left;
+  color: #000;
+}
+#projects .personal-projects .project-card h3,
+#projects .personal-projects .project-card p,
+#projects .personal-projects .project-card li,
+#projects .personal-projects .project-card a,
+#projects .personal-projects .project-card strong { color: #000 !important; }
+
     /* Solid black button for "Load more projects" */
 #loadMoreProjects.black-btn {
   background: #000;
@@ -2510,45 +2535,6 @@
       </div>
     </div>
 
-    <!-- Personal Project: Splitwiser -->
-    <div class="project-card" id="proj-splitwiser">
-      <div class="role-header">
-        <div class="splitwiser-mark" aria-hidden="true">S</div>
-        <div>
-          <h3 class="role-title">Splitwiser — Expense-Splitting Web Application</h3>
-          <p class="role-meta">Personal Project / Product Build · Live web application · No installation required</p>
-        </div>
-      </div>
-
-      <div class="gdrc-columns">
-        <!-- Left: Project Description -->
-        <div class="gdrc-column">
-          <p><strong>Overview:</strong> A free expense-splitting application for groups and trips, designed to make shared costs transparent at the level of the individual bill item. Users can scan a restaurant bill, record exactly who shared each item, and review the complete breakup before settling.</p>
-          <ul>
-            <li><strong>Item-level splitting:</strong> each line item defaults to an equal percentage split, can be edited person by person, and must total exactly 100% before saving; discount, tax and service charge are allocated proportionally.</li>
-            <li><strong>Shared visibility with privacy controls:</strong> everyone included in a bill can view its items, participants, percentages, charges and bill photograph on a read-only basis, while only the person who created the entry can edit or delete it. The photograph is retained privately for three days and then deleted automatically.</li>
-            <li><strong>Complete expense workflow:</strong> PIN-based access, groups and trips, recurring expenses with explicitly selected participants, settle-up in the fewest payments, currency selection at group level, and email or WhatsApp payment reminders.</li>
-          </ul>
-          <p><strong>My contribution:</strong> I conceived the product and defined its requirements, system architecture, user experience, privacy model and feature priorities. I directed each iteration, tested the application against real expense scenarios, identified gaps from user feedback, and made the product and deployment decisions.</p>
-          <p><strong>Implementation:</strong> Code implementation, debugging and deployment execution were carried out by Muse (moosewala), my AI agent, under my direction and review.</p>
-          <div class="project-links">
-            <a href="https://somikds3-glitch.github.io/Splitwiser-Database/index3.html" target="_blank" rel="noopener">Open Splitwiser →</a>
-            <a href="splitwiser-demo.mp4" target="_blank" rel="noopener">Watch the demo video →</a>
-            <a href="splitwiser-infographic.png" target="_blank" rel="noopener">View the infographic →</a>
-          </div>
-        </div>
-
-        <!-- Right: Demo video and infographic -->
-        <div class="gdrc-column">
-          <video class="project-video portrait" controls preload="metadata" playsinline poster="splitwiser-demo-poster.jpg" src="splitwiser-demo.mp4">
-            Your browser can't play this video. <a href="splitwiser-demo.mp4">Download the Splitwiser demo</a>.
-          </video>
-          <p><strong>Product demonstration (5:02):</strong> a guided walkthrough of joining, adding and scanning expenses, percentage splitting, group visibility, recurring bills, reminders and settle-up.</p>
-          <img src="splitwiser-infographic.png" alt="Splitwiser infographic summarising item-level percentage splitting, shared bill visibility, three-day bill photograph retention and PIN-based privacy" style="width:100%; height:auto; border-radius:8px;" loading="lazy">
-        </div>
-      </div>
-    </div>
-
     <!-- Project 1: Evalueserve -->
     <div class="project-card" id="proj-evs">
       <div class="role-header">
@@ -2725,6 +2711,49 @@
   <!-- Load More Button -->
   <div style="text-align:center; margin-top:20px;">
     <button id="loadMoreProjects" class="black-btn" type="button">Load more projects</button>
+  </div>
+
+  <!-- Personal Projects subsection -->
+  <div class="personal-projects" id="personal-projects">
+    <h3>Personal Projects</h3>
+    <!-- Personal Project: Splitwiser -->
+    <div class="project-card" id="proj-splitwiser">
+      <div class="role-header">
+        <div class="splitwiser-mark" aria-hidden="true">S</div>
+        <div>
+          <h3 class="role-title">Splitwiser — Expense-Splitting Web Application</h3>
+          <p class="role-meta">Personal Project / Product Build · Live web application · No installation required</p>
+        </div>
+      </div>
+
+      <div class="gdrc-columns">
+        <!-- Left: Project Description -->
+        <div class="gdrc-column">
+          <p><strong>Overview:</strong> A free expense-splitting application for groups and trips, designed to make shared costs transparent at the level of the individual bill item. Users can scan a restaurant bill, record exactly who shared each item, and review the complete breakup before settling.</p>
+          <ul>
+            <li><strong>Item-level splitting:</strong> each line item defaults to an equal percentage split, can be edited person by person, and must total exactly 100% before saving; discount, tax and service charge are allocated proportionally.</li>
+            <li><strong>Shared visibility with privacy controls:</strong> everyone included in a bill can view its items, participants, percentages, charges and bill photograph on a read-only basis, while only the person who created the entry can edit or delete it. The photograph is retained privately for three days and then deleted automatically.</li>
+            <li><strong>Complete expense workflow:</strong> PIN-based access, groups and trips, recurring expenses with explicitly selected participants, settle-up in the fewest payments, currency selection at group level, and email or WhatsApp payment reminders.</li>
+          </ul>
+          <p><strong>My contribution:</strong> I conceived the product and defined its requirements, system architecture, user experience, privacy model and feature priorities. I directed each iteration, tested the application against real expense scenarios, identified gaps from user feedback, and made the product and deployment decisions.</p>
+          <p><strong>Implementation:</strong> Code implementation, debugging and deployment execution were carried out by Meta Muse, an AI agent, under my direction and review.</p>
+          <div class="project-links">
+            <a href="https://somikds3-glitch.github.io/Splitwiser-Database/index3.html" target="_blank" rel="noopener">Open Splitwiser →</a>
+            <a href="splitwiser-demo.mp4" target="_blank" rel="noopener">Watch the demo video →</a>
+            <a href="splitwiser-infographic.png" target="_blank" rel="noopener">View the infographic →</a>
+          </div>
+        </div>
+
+        <!-- Right: Demo video and infographic -->
+        <div class="gdrc-column">
+          <video class="project-video portrait" controls preload="metadata" playsinline poster="splitwiser-demo-poster.jpg" src="splitwiser-demo.mp4">
+            Your browser can't play this video. <a href="splitwiser-demo.mp4">Download the Splitwiser demo</a>.
+          </video>
+          <p><strong>Product demonstration (5:02):</strong> a guided walkthrough of joining, adding and scanning expenses, percentage splitting, group visibility, recurring bills, reminders and settle-up.</p>
+          <img src="splitwiser-infographic.png" alt="Splitwiser infographic summarising item-level percentage splitting, shared bill visibility, three-day bill photograph retention and PIN-based privacy" style="width:100%; height:auto; border-radius:8px;" loading="lazy">
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
