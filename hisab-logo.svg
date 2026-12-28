@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Hisab logo">
+  <rect width="512" height="512" rx="112" fill="#101827"/>
+  <rect x="136" y="112" width="80" height="288" rx="20" fill="#ffffff"/>
+  <rect x="296" y="112" width="80" height="288" rx="20" fill="#00a79a"/>
+  <path d="M216 232h38l-16 48h-22z" fill="#0066cc"/>
+  <path d="M266 232h30v48h-46z" fill="#ffffff"/>
+</svg>
