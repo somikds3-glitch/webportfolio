@@ -108,6 +108,34 @@ footer b{color:var(--gold2)}
     <p class="progress" id="lanternProgress">0 of 4 lanterns lit</p>
   </section>
 
+  <section>
+    <h2>For Baba</h2>
+    <p class="lead">A separate note, just for you.</p>
+    <div class="card">
+      <div class="btnrow" style="margin-top:0"><button class="primary" id="babaBtn" type="button">Baba, tap here</button></div>
+      <div class="letter" id="babaNote">
+        <p>Baba,</p>
+        <p>Happy New Year. Thank you for the steady way you have always handled things — I have learnt more from watching you than from anything you formally taught me.</p>
+        <p>For 2027, take care of your health, take your walks, and don't carry everyone's worries on your own. Some of that load is mine now.</p>
+        <p class="sign">— Babai</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>For Maa</h2>
+    <p class="lead">And one just for you, Maa.</p>
+    <div class="card">
+      <div class="btnrow" style="margin-top:0"><button class="pink" id="maaBtn" type="button">Maa, tap here</button></div>
+      <div class="letter" id="maaNote">
+        <p>Maa,</p>
+        <p>Happy New Year. Thank you for always knowing when something is wrong before I say it, and for the food, the calls and the worrying — in that order.</p>
+        <p>For 2027, please look after yourself the way you look after everyone else. Rest properly. I will call more, not only when I need something.</p>
+        <p class="sign">— Babai</p>
+      </div>
+    </div>
+  </section>
+
   <p class="divider">✦ ✦ ✦</p>
 
   <!-- SEPARATE: Das family wish generator -->
@@ -183,6 +211,12 @@ tick();setInterval(tick,1000);
 
 /* ---------- Letter ---------- */
 $("letterBtn").onclick=function(){var l=$("letter");l.classList.toggle("show");this.textContent=l.classList.contains("show")?"💌 Close the note":"💌 A short note";if(l.classList.contains("show")){show(3);l.scrollIntoView({behavior:"smooth",block:"center"})}};
+
+
+/* ---------- Separate notes for Baba and Maa ---------- */
+[["babaBtn","babaNote"],["maaBtn","maaNote"]].forEach(function(pair){
+  $(pair[0]).onclick=function(){var n=$(pair[1]);n.classList.toggle("show");if(n.classList.contains("show")){show(2);n.scrollIntoView({behavior:"smooth",block:"center"})}};
+});
 
 /* ---------- Lanterns ---------- */
 var LANTERNS=[
