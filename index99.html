@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Everyone Has a Story — Aastha's Comic</title>
+<meta name="description" content="A warm, witty comic starter page for Aastha: cats, films, craft, voice notes, and starting again.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fff8ec;color:#2b2118;line-height:1.55}
+a{color:#8a3b12}button{font:inherit;cursor:pointer}
+.wrap{max-width:980px;margin:auto;padding:20px 18px 64px}
+.hero{text-align:center;padding:52px 18px 34px;background:radial-gradient(circle at 20% 10%,#ffe3a3,transparent 42%),radial-gradient(circle at 85% 20%,#ffd1dc,transparent 40%),linear-gradient(160deg,#fff3d6,#ffe9e4);border:3px solid #2b2118;border-radius:28px;box-shadow:8px 8px 0 #2b2118}
+.kicker{letter-spacing:.18em;text-transform:uppercase;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;color:#8a3b12}
+h1{font-size:clamp(2.4rem,8vw,4.6rem);line-height:1.02;margin:.25em 0}
+h2{font-size:clamp(1.7rem,5vw,2.5rem);margin:1.6em 0 .4em}
+h3{margin:.2em 0 .4em;font-size:1.35rem}
+.sub{font-size:1.15rem;max-width:680px;margin:auto}
+.pill{display:inline-block;background:#2b2118;color:#fff8ec;border-radius:999px;padding:7px 14px;margin:14px 4px 0;font-family:system-ui,sans-serif;font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:#fffdf7;border:2.5px solid #2b2118;border-radius:20px;padding:20px;box-shadow:5px 5px 0 #e8b04b}
+.card.pink{box-shadow:5px 5px 0 #e88ca0}.card.teal{box-shadow:5px 5px 0 #5aa79b}
+.big{font-size:2.6rem;line-height:1}
+.tag{display:inline-block;background:#ffe3a3;border:1.5px solid #2b2118;border-radius:999px;padding:2px 10px;margin:3px;font-family:system-ui,sans-serif;font-size:.85rem}
+.quote{font-style:italic;font-size:1.12rem}
+.btn{background:#8a3b12;color:#fff;border:2.5px solid #2b2118;border-radius:999px;padding:11px 20px;font-weight:700;box-shadow:4px 4px 0 #2b2118}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #2b2118}
+.btn.alt{background:#fffdf7;color:#2b2118}
+.scale{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.scale button{font-size:1.7rem;background:#fff;border:2.5px solid #2b2118;border-radius:16px;padding:8px 14px}
+.scale button.on{background:#ffe3a3;transform:rotate(-3deg) scale(1.08)}
+#verdict{font-weight:700;min-height:1.6em}
+.seed{cursor:pointer;text-align:left;width:100%}
+.seed .more{display:none}.seed.open .more{display:block}
+.seed.open{background:#fff3d6}
+.q{counter-reset:q}
+.q li{margin:14px 0;font-size:1.08rem}
+.boundary{background:#2b2118;color:#fff8ec;border-radius:22px;padding:24px;box-shadow:6px 6px 0 #e88ca0}
+.boundary h3{color:#ffe3a3}
+.check{display:block;margin:10px 0;font-family:system-ui,sans-serif}
+footer{text-align:center;margin-top:48px;color:#6b5a4a;font-family:system-ui,sans-serif;font-size:.92rem}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(80px);background:#2b2118;color:#fff8ec;padding:12px 20px;border-radius:999px;transition:.3s;font-family:system-ui,sans-serif;z-index:9}
+.toast.show{transform:translateX(-50%)}
+@media(max-width:560px){.hero{padding:38px 14px 26px}.card{padding:17px}}
+</style></head><body><main class="wrap">
+
+<section class="hero">
+<div class="kicker">A comic in the making · Episode seeds inside</div>
+<h1>Everyone<br>has a story. 🐱</h1>
+<p class="sub">Aastha's comic — curious, stubborn, funny without trying, and starting a new chapter. Told in her own words first, voice notes very much included. 🎙️</p>
+<span class="pill">Warm</span><span class="pill">Witty</span><span class="pill">Hopeful</span><span class="pill">Family-friendly</span>
+<p style="margin-top:22px"><button class="btn" onclick="document.getElementById('seeds').scrollIntoView()">Open the episode seeds ↓</button>
+<button class="btn alt" onclick="surprise()">🔀 Surprise seed</button></p>
+</section>
+
+<h2>Meet the cast</h2>
+<div class="grid">
+<article class="card pink"><div class="big">🌟</div><h3>Aastha — the protagonist</h3>
+<p>Warm and easily excited, just as easily outraged — sometimes in the same minute. Asks real questions and wants real answers: <em>“matlab?”</em> Polite at the centre, calls out nonsense, then laughs at it. Ambitious on her own terms.</p>
+<p><span class="tag">curious</span><span class="tag">stubborn</span><span class="tag">funny without trying</span><span class="tag">new chapter energy</span></p>
+<p class="quote">Comic flaw: announces she is not interested, then asks for every detail.</p></article>
+
+<article class="card teal"><div class="big">🌀</div><h3>Somik — best-friend chaos agent</h3>
+<p>Producer of this comic. Teases first, helps second, always does both. Invents hashtags and nicknames, and has a film recommendation for every mood — each one slightly worse than the last.</p>
+<p><span class="tag">chaos agent</span><span class="tag">film recommender</span><span class="tag">nickname department</span></p>
+<p class="quote">He sends jokes. She sends 😒. Neither stops.</p></article>
+</div>
+
+<h2>Things she loves</h2>
+<div class="grid">
+<article class="card"><div class="big">🐈</div><h3>Cats</h3><p>Her spirit animal. A room of rescued cats is, officially, heaven.</p></article>
+<article class="card"><div class="big">🎬</div><h3>Grand old films</h3><p>Especially gloriously over-the-top Hindi ones. “Something as grand as <em>Tiranga</em>” is the brief.</p></article>
+<article class="card"><div class="big">🧵</div><h3>Craft &amp; textiles</h3><p>Madhubani painted on fabric, and the artisans who make it, are on the visit list.</p></article>
+<article class="card"><div class="big">🥺</div><h3>Grogu</h3><p>Non-negotiable. Not knowing Grogu briefly endangers the friendship.</p></article>
+<article class="card"><div class="big">🍜</div><h3>“Healthy maggi”</h3><p>Her own invention. Potato and pumpkin included. The intestine has filed a complaint.</p></article>
+<article class="card"><div class="big">🎙️</div><h3>Voice notes</h3><p>The real conversation is spoken. One question has a habit of becoming twenty.</p></article>
+</div>
+
+<h2>The 😒 scale</h2>
+<section class="card"><p>One 😒 is a full reply. Five is a verdict. Tap to calibrate:</p>
+<div class="scale" id="scale"></div><p id="verdict">Awaiting judgement…</p></section>
+
+<h2 id="seeds">Episode seeds</h2>
+<p>Light, safe starting points. Tap a card to open it. Nothing here is an approved episode yet — Aastha picks, changes, or removes anything.</p>
+<div class="grid" id="seedGrid"></div>
+
+<h2>First five questions</h2>
+<p>One voice note each. No rush, no polish needed — her phrasing comes first.</p>
+<section class="card"><ol class="q">
+<li>What happened the last time you laughed until you couldn't speak?</li>
+<li>Describe your childhood kitchen. Who is in it, and what is cooking?</li>
+<li>Which film character would you want living next door, and why?</li>
+<li>What did you do on your first free day in the new city?</li>
+<li><strong>What must never be in this comic?</strong></li>
+</ol>
+<label class="check"><input type="checkbox" onchange="progress()"> Q1 answered</label>
+<label class="check"><input type="checkbox" onchange="progress()"> Q2 answered</label>
+<label class="check"><input type="checkbox" onchange="progress()"> Q3 answered</label>
+<label class="check"><input type="checkbox" onchange="progress()"> Q4 answered</label>
+<label class="check"><input type="checkbox" onchange="progress()"> Q5 answered — boundaries set</label>
+<p id="prog"><strong>0 of 5</strong> — the story is warming up.</p>
+<button class="btn" onclick="copyQs()">📋 Copy the five questions</button></section>
+
+<h2>Before episode 1</h2>
+<section class="boundary"><h3>Question 5 decides what everything else is allowed to be.</h3>
+<p>Her own words come first. Options, not a finished version. She can stop, change, or remove anything at any stage — because AI writing should never lose the humane touch.</p>
+<p>How her character looks, dresses and sounds, which name to use, and who gets to see it: all hers to fill in.</p></section>
+
+<h2>Themes to test with her</h2>
+<div class="grid">
+<article class="card"><h3>🌱 Starting again</h3><p>And enjoying it.</p></article>
+<article class="card"><h3>☕ Good company</h3><p>Being good company for yourself — solo dates included.</p></article>
+<article class="card"><h3>🤝 Never too polite</h3><p>A friendship that lasts because it never gets too polite.</p></article>
+<article class="card"><h3>🐾 Everyone has a story</h3><p>Even a cat. Especially a cat.</p></article>
+</div>
+
+<footer>Draft starter page, approved to begin · Nothing publishes without Aastha seeing it first · Made with Somik, for Aastha 💛</footer>
+</main><div class="toast" id="toast">Copied!</div>
+<script>
+const verdicts=["Awaiting judgement…","One 😒 — a full reply, received.","Two 😒😒 — noted, with feeling.","Three 😒😒😒 — the nonsense has been called out.","Four 😒😒😒😒 — laughter may follow. Or not.","Five 😒😒😒😒😒 — that is a verdict."];
+const scale=document.getElementById('scale');
+for(let i=1;i<=5;i++){const b=document.createElement('button');b.textContent='😒'.repeat(i);b.onclick=()=>{[...scale.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('verdict').textContent=verdicts[i]};scale.appendChild(b)}
+const seeds=[
+["🐱 The Cat Café","Opening-episode seed","A solo Christmas date to a pet café. Worry first, then: “This place is heaven!!!!!” Somik spots puppies; she corrects him — she is there for the cats. All rescues. “Everyone has a story.”"],
+["🎬 Tiranga Night","Film seed","One old film is too pathetic, so the family switches to Tiranga. She is hooked by the velvet outfit and wants something equally grand tomorrow. Somik offers worse and worse titles."],
+["🍜 Healthy Maggi","Kitchen seed","She proudly sends a photo. Somik sees potato and pumpkin and files a complaint on behalf of her intestine."],
+["🚗 The Impala Misunderstanding","Wordplay seed","He is talking about a band. She is talking about a car. “The only Impala I know is Chevrolet Implaa.”"],
+["🥺 The Grogu Gap","Friendship seed","Somik wants a Groot. Aastha wants a Grogu. He does not know who that is. The friendship is briefly in danger."],
+["🌱 New Chapter","Hopeful seed","Starting again, on her own terms — dreams, aspirations, and succeeding because she knows she can and deserves that."]];
+const grid=document.getElementById('seedGrid');
+seeds.forEach(s=>{const b=document.createElement('button');b.className='card seed';b.innerHTML=`<h3>${s[0]}</h3><p><span class="tag">${s[1]}</span></p><p class="more">${s[2]}</p><p><strong>Tap to open / close</strong></p>`;b.onclick=()=>b.classList.toggle('open');grid.appendChild(b)});
+function surprise(){const cards=[...grid.children];cards.forEach(c=>c.classList.remove('open'));const c=cards[Math.floor(Math.random()*cards.length)];c.classList.add('open');c.scrollIntoView({behavior:'smooth',block:'center'})}
+function progress(){const n=document.querySelectorAll('.check input:checked').length;document.getElementById('prog').innerHTML=`<strong>${n} of 5</strong> — `+(n===5?"boundaries set, episode 1 may begin. 🎬":n===0?"the story is warming up.":"keep the voice notes coming. 🎙️")}
+function copyQs(){const t="First five questions for Aastha's comic (one voice note each):\n1. What happened the last time you laughed until you couldn't speak?\n2. Describe your childhood kitchen. Who is in it, and what is cooking?\n3. Which film character would you want living next door, and why?\n4. What did you do on your first free day in the new city?\n5. What must never be in this comic?";
+const done=()=>{const el=document.getElementById('toast');el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1800)};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(()=>fallback(t,done))}else fallback(t,done)}
+function fallback(t,done){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();done()}
+</script></body></html>
