@@ -114,7 +114,7 @@ footer b{color:var(--gold2)}
   <section id="generator">
     <p class="eyebrow">For Maa &amp; Baba to share with the world</p>
     <h2>Das Family Wish Generator 🎁</h2>
-    <p class="lead">Maa, Baba — pick a wish below, add a name if you like, then copy it for WhatsApp or download it as a beautiful image to forward. Every wish is signed from our family.</p>
+    <p class="lead">Maa, Baba — pick a wish below, add a name if you like, then copy it for WhatsApp or download it as a beautiful infographic image to forward. Every wish is signed from our family.</p>
 
     <div class="cats" id="cats"></div>
     <div class="msgs" id="msgs"></div>
@@ -122,13 +122,22 @@ footer b{color:var(--gold2)}
     <div class="card" style="margin-top:20px">
       <label for="toName">Who is this wish for? (optional)</label>
       <input type="text" id="toName" placeholder="e.g. Sharma ji, Didi, our neighbours…" maxlength="60">
+      <label>Who is sending this wish?</label>
+      <div class="cats" style="justify-content:flex-start;margin-bottom:6px">
+        <button type="button" class="cat sel" id="senderDas">🏠 The Das Family</button>
+        <button type="button" class="cat" id="senderCustomBtn">✍️ Custom sender</button>
+      </div>
+      <div id="customSenderWrap" style="display:none">
+        <input type="text" id="customSender" placeholder="Type sender name, e.g. Sibaji &amp; Sangeeta Das" maxlength="70">
+      </div>
+      <p class="progress" style="text-align:left;margin-top:8px">Sender appears in both the copied WhatsApp text and the infographic image.</p>
       <label>Pick a colour for your image card</label>
       <div class="themes" id="themes"></div>
       <div class="preview" id="preview"></div>
       <div class="btnrow">
         <button class="primary" id="copyBtn" type="button">📋 Copy for WhatsApp</button>
         <button class="teal" id="waBtn" type="button">💬 Open in WhatsApp</button>
-        <button class="pink" id="imgBtn" type="button">🖼️ Download image</button>
+        <button class="pink" id="imgBtn" type="button">🖼️ Download infographic</button>
         <button id="shuffleBtn" type="button">🔀 Surprise me</button>
       </div>
       <canvas id="cardCanvas" width="1080" height="1350" aria-label="Preview of your New Year image card"></canvas>
@@ -213,10 +222,15 @@ var THEMES=[
  {name:"Maroon",a:"#2a0a0a",b:"#7a2a1f",accent:"#ffdf8e"}];
 var curTheme=THEMES[0];
 
+var senderMode="das";
+function senderName(){
+  if(senderMode==="custom"){var v=$("customSender").value.trim();return v||"The Das Family"}
+  return "The Das Family";
+}
 function wishText(){
   var to=$("toName").value.trim();
-  var head=to?("Dear "+to+",\n\n"):"";
-  return head+curMsg+"\n\n— With warm regards,\nThe Das Family 🙏";
+  var head="🎆 Happy New Year 2027 🎆\n\n"+(to?("Dear "+to+",\n\n"):"");
+  return head+curMsg+"\n\n— With warm regards,\n"+senderName()+" 🙏";
 }
 function renderCats(){
   $("cats").innerHTML="";
@@ -238,24 +252,43 @@ function renderThemes(){
 function wrap(c,text,x,y,maxW,lh){var words=text.split(" "),line="",yy=y;
   words.forEach(function(w){var test=line?line+" "+w:w;if(c.measureText(test).width>maxW&&line){c.fillText(line,x,yy);line=w;yy+=lh}else line=test});
   if(line)c.fillText(line,x,yy);return yy}
+function roundRect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function drawCard(){
   var cv=$("cardCanvas"),c=cv.getContext("2d"),W=cv.width,H=cv.height,t=curTheme;
   var g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,t.a);g.addColorStop(1,t.b);c.fillStyle=g;c.fillRect(0,0,W,H);
-  for(var i=0;i<160;i++){c.globalAlpha=.25+Math.random()*.6;c.fillStyle="#fff";c.beginPath();c.arc(Math.random()*W,Math.random()*H,Math.random()*2.2+.6,0,6.283);c.fill()}
-  c.globalAlpha=1;c.strokeStyle=t.accent;c.lineWidth=6;c.strokeRect(42,42,W-84,H-84);
+  for(var i=0;i<170;i++){c.globalAlpha=.2+Math.random()*.6;c.fillStyle="#fff";c.beginPath();c.arc(Math.random()*W,Math.random()*H,Math.random()*2.2+.6,0,6.283);c.fill()}
+  c.globalAlpha=1;
+  /* firework bursts, infographic header art */
+  [[170,190],[910,190],[540,120]].forEach(function(pt,bi){
+    for(var k=0;k<26;k++){var a=k/26*6.283;c.strokeStyle=bi===1?"#ff7aa8":t.accent;c.globalAlpha=.85;c.lineWidth=5;c.beginPath();
+      c.moveTo(pt[0]+Math.cos(a)*26,pt[1]+Math.sin(a)*26);c.lineTo(pt[0]+Math.cos(a)*78,pt[1]+Math.sin(a)*78);c.stroke()}
+    c.globalAlpha=1;c.fillStyle="#fff";c.beginPath();c.arc(pt[0],pt[1],10,0,6.283);c.fill();
+  });
+  c.strokeStyle=t.accent;c.lineWidth=6;c.strokeRect(42,42,W-84,H-84);
   c.lineWidth=2;c.strokeRect(62,62,W-124,H-124);
-  c.textAlign="center";c.fillStyle=t.accent;c.font="700 44px Georgia,serif";c.fillText("✦  HAPPY NEW YEAR  ✦",W/2,210);
-  c.fillStyle="#ffffff";c.font="900 190px Georgia,serif";c.fillText("2027",W/2,410);
-  c.fillStyle=t.accent;c.font="italic 52px Georgia,serif";c.fillText("শুভ নববর্ষ",W/2,500);
-  var to=$("toName").value.trim();
-  c.fillStyle="#ffffff";var y=620;
-  if(to){c.font="700 54px Georgia,serif";y=wrap(c,"Dear "+to+",",W/2,y,W-220,68)+96}
-  c.font="52px Georgia,serif";y=wrap(c,curMsg,W/2,y,W-220,74);
-  c.fillStyle=t.accent;c.font="italic 48px Georgia,serif";c.fillText("— With warm regards,",W/2,H-250);
-  c.fillStyle="#ffffff";c.font="900 72px Georgia,serif";c.fillText("The Das Family",W/2,H-155);
+  c.textAlign="center";
+  c.fillStyle=t.accent;c.font="700 46px Georgia,serif";c.fillText("✦  HAPPY NEW YEAR  ✦",W/2,300);
+  c.fillStyle="#ffffff";c.font="900 215px Georgia,serif";c.fillText("2027",W/2,500);
+  c.fillStyle=t.accent;c.font="italic 54px Georgia,serif";c.fillText("শুভ নববর্ষ",W/2,585);
+  /* wish panel */
+  roundRect(c,110,640,W-220,380,36);c.fillStyle="rgba(255,255,255,.10)";c.fill();
+  c.strokeStyle=t.accent;c.lineWidth=3;c.stroke();
+  var to=$("toName").value.trim(),y=730;
+  c.fillStyle="#ffffff";
+  if(to){c.font="700 52px Georgia,serif";y=wrap(c,"Dear "+to+",",W/2,y,W-300,64)+84}
+  c.font="50px Georgia,serif";wrap(c,curMsg,W/2,y,W-300,70);
+  /* icon strip */
+  c.font="64px sans-serif";c.fillText("🏮   🌸   🪔   ✨",W/2,1120);
+  /* sender block */
+  c.fillStyle=t.accent;c.font="italic 46px Georgia,serif";c.fillText("— With warm regards,",W/2,1200);
+  c.fillStyle="#ffffff";var sn=senderName();c.font="900 "+(sn.length>26?48:66)+"px Georgia,serif";
+  wrap(c,sn,W/2,1275,W-220,72);
 }
 function update(){$("preview").textContent=wishText();drawCard()}
 $("toName").addEventListener("input",update);
+$("customSender").addEventListener("input",update);
+$("senderDas").onclick=function(){senderMode="das";this.classList.add("sel");$("senderCustomBtn").classList.remove("sel");$("customSenderWrap").style.display="none";update()};
+$("senderCustomBtn").onclick=function(){senderMode="custom";this.classList.add("sel");$("senderDas").classList.remove("sel");$("customSenderWrap").style.display="block";$("customSender").focus();update()};
 $("copyBtn").onclick=function(){
   var text=wishText();
   function done(){toast("📋 Copied! Paste it in any WhatsApp chat")}
