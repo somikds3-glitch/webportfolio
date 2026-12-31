@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Happy New Year Maa &amp; Baba — from Somik | Das Family</title>
-<meta name="description" content="A Happy New Year wish from Somik Das to his parents, with a Das family New Year wish generator to copy, share on WhatsApp, or download as an image.">
+<title>Happy New Year Maa &amp; Baba — from Babai | Das Family</title>
+<meta name="description" content="A Happy New Year wish from Babai (Somik Das) to his parents, with a Das family New Year wish generator to copy, share on WhatsApp, or download as an image.">
 <meta name="theme-color" content="#0b1026">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -76,9 +76,9 @@ footer b{color:var(--gold2)}
 <main>
   <!-- PRIMARY: Somik's wish to his parents -->
   <div class="hero">
-    <p class="eyebrow">From Somik Das, with all my love</p>
+    <p class="eyebrow">From Babai</p>
     <h1>Happy New Year<br>Maa &amp; Baba <span class="yr">2027</span></h1>
-    <p class="sub">Maa, Baba — everything good in my life starts with you two. This year, I just want you healthy, smiling, and a little bit spoiled by your son.</p>
+    <p class="sub">Maa, Baba — happy new year. Wishing you both good health and a peaceful 2027.</p>
     <p class="bengali">শুভ নববর্ষ, মা আর বাবা</p>
     <div class="count" aria-label="Countdown to New Year">
       <div><b id="cdD">–</b><span>Days</span></div>
@@ -88,22 +88,22 @@ footer b{color:var(--gold2)}
     </div>
     <p class="countlabel" id="cdLabel">until 2027 begins</p>
     <div class="btnrow">
-      <button class="primary" id="fireBtn" type="button">🎆 Light the fireworks</button>
-      <button class="pink" id="letterBtn" type="button">💌 Open my letter</button>
+      <button class="primary" id="fireBtn" type="button">🎆 Fireworks</button>
+      <button class="pink" id="letterBtn" type="button">💌 A short note</button>
     </div>
     <div class="card letter" id="letter">
-      <p>Dear Maa and Baba,</p>
-      <p>Another year, and I am still your Babai — just with a few more responsibilities and the same need for your blessings before anything big.</p>
-      <p>Thank you for every sacrifice you never announced, every worry you quietly carried, and every time you believed in me before the result arrived. Whatever I build in 2027, your names are written under it first.</p>
-      <p>My only wish this year: good health for both of you, long walks, good food, lots of laughter — and many more years of me troubling you both, lovingly.</p>
-      <p>Happy New Year, Maa. Happy New Year, Baba.</p>
-      <p class="sign">— Your Somik</p>
+      <p>Maa and Baba,</p>
+      <p>Another year gone. Still your Babai, just a bit busier.</p>
+      <p>Thank you for everything you have done for me — most of it without ever making a show of it. I notice, even if I don't say it often enough.</p>
+      <p>For 2027, I mainly want you both healthy and at peace. Eat well, walk a little, worry a little less about me.</p>
+      <p>Happy New Year to you both.</p>
+      <p class="sign">— Babai</p>
     </div>
   </div>
 
   <section>
     <h2>Tap the lanterns 🏮</h2>
-    <p class="lead">Four little wishes I am sending up for you both. Tap each lantern to light it.</p>
+    <p class="lead">Four wishes for you both. Tap each lantern.</p>
     <div class="lanterns" id="lanterns"></div>
     <p class="progress" id="lanternProgress">0 of 4 lanterns lit</p>
   </section>
@@ -112,9 +112,9 @@ footer b{color:var(--gold2)}
 
   <!-- SEPARATE: Das family wish generator -->
   <section id="generator">
-    <p class="eyebrow">For Maa &amp; Baba to share with the world</p>
+    <p class="eyebrow">For Maa &amp; Baba to share</p>
     <h2>Das Family Wish Generator 🎁</h2>
-    <p class="lead">Maa, Baba — pick a wish below, add a name if you like, then copy it for WhatsApp or download it as a beautiful infographic image to forward. Every wish is signed from our family.</p>
+    <p class="lead">Pick a wish, add a name if you like, then copy it for WhatsApp or download it as an image to forward.</p>
 
     <div class="cats" id="cats"></div>
     <div class="msgs" id="msgs"></div>
@@ -146,8 +146,8 @@ footer b{color:var(--gold2)}
   </section>
 
   <footer>
-    Made with love by <b>Somik Das</b> for Maa &amp; Baba.<br>
-    Wishes shared from here go out as a greeting from the <b>Das family</b>. Happy New Year 2027! 🎉
+    Made by <b>Babai</b> for Maa &amp; Baba.<br>
+    Wishes shared from here go out from the <b>Das family</b> — or any sender you choose. Happy New Year 2027.
   </footer>
 </main>
 <div class="toast" id="toast"></div>
@@ -182,19 +182,19 @@ function tick(){var target=new Date("2027-01-01T00:00:00+05:30").getTime(),now=D
 tick();setInterval(tick,1000);
 
 /* ---------- Letter ---------- */
-$("letterBtn").onclick=function(){var l=$("letter");l.classList.toggle("show");this.textContent=l.classList.contains("show")?"💌 Close the letter":"💌 Open my letter";if(l.classList.contains("show")){show(3);l.scrollIntoView({behavior:"smooth",block:"center"})}};
+$("letterBtn").onclick=function(){var l=$("letter");l.classList.toggle("show");this.textContent=l.classList.contains("show")?"💌 Close the note":"💌 A short note";if(l.classList.contains("show")){show(3);l.scrollIntoView({behavior:"smooth",block:"center"})}};
 
 /* ---------- Lanterns ---------- */
 var LANTERNS=[
- {ico:"🏮",t:"Health",w:"May Maa and Baba stay strong, active and full of energy all through 2027."},
- {ico:"🌸",t:"Happiness",w:"May your days be full of laughter, good food, and people who love you."},
- {ico:"🪔",t:"Peace",w:"May our home stay calm, blessed, and always full of warmth."},
- {ico:"✨",t:"Together",w:"May we celebrate many, many more New Years together — that is my biggest wish."}];
+ {ico:"🏮",t:"Health",w:"Good health and strength through 2027."},
+ {ico:"🌸",t:"Happiness",w:"Plenty of good days, good food and family time."},
+ {ico:"🪔",t:"Peace",w:"A calm home and a clear mind."},
+ {ico:"✨",t:"Together",w:"Many more New Years together."}];
 var lit=0;
 LANTERNS.forEach(function(L){
   var b=document.createElement("button");b.type="button";b.className="lantern";
   b.innerHTML='<span class="ico">'+L.ico+'</span><span class="t">'+L.t+'</span><span class="w">'+L.w+'</span>';
-  b.onclick=function(){if(!b.classList.contains("open")){b.classList.add("open");lit++;$("lanternProgress").textContent=lit+" of 4 lanterns lit";var r=b.getBoundingClientRect();burst(r.left+r.width/2,r.top+40);if(lit===4){show(6);toast("🏮 All four wishes lit for Maa & Baba!")}}};
+  b.onclick=function(){if(!b.classList.contains("open")){b.classList.add("open");lit++;$("lanternProgress").textContent=lit+" of 4 lanterns lit";var r=b.getBoundingClientRect();burst(r.left+r.width/2,r.top+40);if(lit===4){show(6);toast("🏮 All four lit. Happy New Year!")}}};
   $("lanterns").appendChild(b);
 });
 
@@ -202,18 +202,18 @@ LANTERNS.forEach(function(L){
 var WISHES={
  "Family & Friends":[
   "Wishing you and your family a very Happy New Year 2027! May the year bring good health, happiness and prosperity to your home.",
-  "As the new year begins, we send you our warmest wishes. May 2027 be kind, healthy and joyful for you and your loved ones. Happy New Year!",
-  "Happy New Year 2027! May your home be filled with laughter, your heart with peace, and your year with blessings."],
+  "Warm wishes for the new year. May 2027 bring you and your family good health and happiness. Happy New Year!",
+  "Happy New Year 2027! Wishing your home happiness, peace and prosperity in the year ahead."],
  "For Elders":[
   "Respected greetings for the New Year 2027. We pray for your good health, long life and happiness, and seek your blessings for the year ahead.",
   "Wishing you a Happy New Year 2027 with folded hands. May God bless you with strength, peace and many happy years with family."],
  "Short & Sweet":[
   "Happy New Year 2027! 🎉 Wishing you health, happiness and success in the year ahead.",
-  "New year, new blessings! Happy 2027 to you and your family. ✨",
+  "Happy 2027 to you and your family. ✨",
   "শুভ নববর্ষ! Happy New Year 2027 — stay healthy, stay smiling. 🌸"],
  "With Blessings":[
   "May the Almighty bless you and your family in 2027 with good health, peace of mind and prosperity in all you do. Happy New Year!",
-  "On this New Year, we pray that every day of 2027 brings you a reason to smile and a blessing to count. Happy New Year!"]};
+  "May 2027 bring you good health, peace and many happy days. Happy New Year!"]};
 var cats=Object.keys(WISHES),curCat=cats[0],curMsg=WISHES[curCat][0];
 var THEMES=[
  {name:"Midnight gold",a:"#0b1026",b:"#3b2a6d",accent:"#f5c451"},
